@@ -1,0 +1,3083 @@
+{
+  "schema": 1,
+  "checked_on": "2026-11-02",
+  "categories": [
+    {
+      "id": "listen",
+      "zh": "听歌与演出",
+      "en": "Listen & concerts",
+      "color": "#a3c9ff"
+    },
+    {
+      "id": "learn",
+      "zh": "乐理与练耳",
+      "en": "Theory & ear training",
+      "color": "#c0b8f4"
+    },
+    {
+      "id": "practice",
+      "zh": "乐器与练习",
+      "en": "Instruments & practice",
+      "color": "#edc29c"
+    },
+    {
+      "id": "create",
+      "zh": "编曲与录音",
+      "en": "Composition & recording",
+      "color": "#a9c5ca"
+    },
+    {
+      "id": "plugins",
+      "zh": "音源与效果器",
+      "en": "Instruments & effects",
+      "color": "#c8b9df"
+    },
+    {
+      "id": "ai",
+      "zh": "AI音乐工具",
+      "en": "AI music tools",
+      "color": "#d4b8ed"
+    },
+    {
+      "id": "scores",
+      "zh": "乐谱与记谱",
+      "en": "Scores & notation",
+      "color": "#c9cf9a"
+    },
+    {
+      "id": "midi",
+      "zh": "MIDI与转写",
+      "en": "MIDI & transcription",
+      "color": "#a2c7af"
+    },
+    {
+      "id": "sounds",
+      "zh": "采样与音色",
+      "en": "Samples & sound libraries",
+      "color": "#e3c19e"
+    },
+    {
+      "id": "release",
+      "zh": "发行与版权",
+      "en": "Releases & rights",
+      "color": "#e2b0b0"
+    },
+    {
+      "id": "research",
+      "zh": "研究与档案",
+      "en": "Research & archives",
+      "color": "#afbbd6"
+    },
+    {
+      "id": "community",
+      "zh": "交流与资讯",
+      "en": "Community & news",
+      "color": "#b8c3a3"
+    }
+  ],
+  "sites": [
+    {
+      "id": "netease",
+      "name": "网易云音乐",
+      "url": "https://music.163.com/",
+      "category": "listen",
+      "description": {
+        "zh": "用歌单、乐评与榜单探索华语及全球音乐。",
+        "en": "Discover Chinese and global music through playlists, charts and listener discussions."
+      },
+      "language": "中文",
+      "cost": "freemium",
+      "account": "varies",
+      "tags": [
+        "听歌",
+        "歌单",
+        "streaming",
+        "playlists"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://music.163.com/"
+      ]
+    },
+    {
+      "id": "qqmusic",
+      "name": "QQ音乐",
+      "url": "https://y.qq.com/",
+      "category": "listen",
+      "description": {
+        "zh": "按歌手、专辑、排行榜和分类歌单查找音乐。",
+        "en": "Find music by artist, album, charts and categorized playlists."
+      },
+      "language": "中文",
+      "cost": "freemium",
+      "account": "varies",
+      "tags": [
+        "听歌",
+        "华语",
+        "streaming",
+        "Chinese music"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://y.qq.com/"
+      ]
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "url": "https://open.spotify.com/",
+      "category": "listen",
+      "description": {
+        "zh": "按风格、心情与推荐歌单发现音乐和播客。",
+        "en": "Find music and podcasts through genres, moods and curated playlists."
+      },
+      "language": "多语言",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "听歌",
+        "播客",
+        "streaming",
+        "podcasts"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://open.spotify.com/",
+        "https://www.spotify.com/us/free/"
+      ]
+    },
+    {
+      "id": "applemusic",
+      "name": "Apple Music",
+      "url": "https://music.apple.com/",
+      "category": "listen",
+      "description": {
+        "zh": "通过编辑推荐、专辑与电台探索音乐目录。",
+        "en": "Explore albums, editorial selections and artist radio."
+      },
+      "language": "多语言",
+      "cost": "paid",
+      "account": "required",
+      "tags": [
+        "听歌",
+        "专辑",
+        "streaming",
+        "albums"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://music.apple.com/",
+        "https://www.apple.com/apple-music/"
+      ]
+    },
+    {
+      "id": "bandcamp",
+      "name": "Bandcamp",
+      "url": "https://bandcamp.com/",
+      "category": "listen",
+      "description": {
+        "zh": "发现独立音乐，试听作品并直接支持音乐人。",
+        "en": "Discover independent releases, preview music and support artists directly."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "optional",
+      "tags": [
+        "独立音乐",
+        "唱片",
+        "indie",
+        "albums"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://bandcamp.com/"
+      ]
+    },
+    {
+      "id": "soundcloud",
+      "name": "SoundCloud",
+      "url": "https://soundcloud.com/",
+      "category": "listen",
+      "description": {
+        "zh": "发掘音乐人上传的原创作品、混音与新声音。",
+        "en": "Explore artist uploads, remixes and emerging sounds."
+      },
+      "language": "多语言",
+      "cost": "freemium",
+      "account": "varies",
+      "tags": [
+        "原创",
+        "混音",
+        "discovery",
+        "remixes"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://soundcloud.com/"
+      ]
+    },
+    {
+      "id": "musictheory",
+      "name": "musictheory.net",
+      "url": "https://www.musictheory.net/",
+      "category": "learn",
+      "description": {
+        "zh": "从基础乐理课程到可自定义的识谱与听力练习。",
+        "en": "Study music fundamentals and customize notation and ear training exercises."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "乐理",
+        "识谱",
+        "theory",
+        "ear training"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.musictheory.net/",
+        "https://www.musictheory.net/faq"
+      ]
+    },
+    {
+      "id": "teoria",
+      "name": "teoría",
+      "url": "https://www.teoria.com/",
+      "category": "learn",
+      "description": {
+        "zh": "结合乐理教程、作品分析与听觉训练学习音乐。",
+        "en": "Combine theory tutorials, musical analysis and aural exercises."
+      },
+      "language": "多语言",
+      "cost": "free",
+      "account": "optional",
+      "tags": [
+        "乐理",
+        "分析",
+        "theory",
+        "analysis"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.teoria.com/",
+        "https://www.teoria.com/en/help/about.php",
+        "https://www.teoria.com/en/help/sessions.php"
+      ]
+    },
+    {
+      "id": "learningmusic",
+      "name": "Ableton Learning Music",
+      "url": "https://learningmusic.ableton.com/",
+      "category": "learn",
+      "description": {
+        "zh": "在浏览器里动手尝试节奏、音阶、和弦与歌曲结构。",
+        "en": "Explore beats, scales, chords and song structure in your browser."
+      },
+      "language": "多语言",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "入门",
+        "节奏",
+        "beginner",
+        "beats"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://learningmusic.ableton.com/",
+        "https://www.ableton.com/en/classroom/support/"
+      ]
+    },
+    {
+      "id": "learningsynths",
+      "name": "Ableton Learning Synths",
+      "url": "https://learningsynths.ableton.com/",
+      "category": "learn",
+      "description": {
+        "zh": "通过交互实验理解振荡器、滤波器与合成声音。",
+        "en": "Learn oscillators, filters and synthesis through interactive experiments."
+      },
+      "language": "多语言",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "合成器",
+        "音色设计",
+        "synthesis",
+        "sound design"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://learningsynths.ableton.com/",
+        "https://www.ableton.com/en/classroom/support/"
+      ]
+    },
+    {
+      "id": "musicca",
+      "name": "Musicca",
+      "url": "https://www.musicca.com/",
+      "category": "learn",
+      "description": {
+        "zh": "用互动练习、虚拟乐器和实用工具巩固音乐基础。",
+        "en": "Build musical skills with exercises, virtual instruments and practical tools."
+      },
+      "language": "多语言",
+      "cost": "free",
+      "account": "optional",
+      "tags": [
+        "乐理",
+        "虚拟钢琴",
+        "theory",
+        "virtual piano"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.musicca.com/"
+      ]
+    },
+    {
+      "id": "tonedear",
+      "name": "TonedEar",
+      "url": "https://tonedear.com/",
+      "category": "learn",
+      "description": {
+        "zh": "围绕音程、和弦、音阶与调内听感进行日常练耳。",
+        "en": "Practice intervals, chords, scales and functional ear training."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "练耳",
+        "音程",
+        "ear training",
+        "intervals"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://tonedear.com/",
+        "https://tonedear.com/ear-training/intervals"
+      ]
+    },
+    {
+      "id": "ableton",
+      "name": "Ableton Live",
+      "url": "https://www.ableton.com/",
+      "category": "create",
+      "description": {
+        "zh": "了解适合编曲、现场演出与声音实验的音乐制作工具。",
+        "en": "Explore music production tools for arranging, live performance and sound experiments."
+      },
+      "language": "多语言",
+      "cost": "paid",
+      "account": "required",
+      "tags": [
+        "工作站",
+        "现场演出",
+        "DAW",
+        "live performance"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.ableton.com/"
+      ]
+    },
+    {
+      "id": "reaper",
+      "name": "REAPER",
+      "url": "https://www.reaper.fm/",
+      "category": "create",
+      "description": {
+        "zh": "灵活的多轨音频与MIDI录制、编辑和混音工作站。",
+        "en": "A flexible workstation for multitrack audio and MIDI recording, editing and mixing."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "none",
+      "tags": [
+        "录音",
+        "混音",
+        "DAW",
+        "MIDI"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.reaper.fm/"
+      ]
+    },
+    {
+      "id": "flstudio",
+      "name": "FL Studio",
+      "url": "https://www.image-line.com/",
+      "category": "create",
+      "description": {
+        "zh": "以步进节奏、钢琴卷帘和编曲工具构建完整作品。",
+        "en": "Build tracks with step sequencing, piano roll editing and arrangement tools."
+      },
+      "language": "多语言",
+      "cost": "paid",
+      "account": "varies",
+      "tags": [
+        "编曲",
+        "电子音乐",
+        "DAW",
+        "beats"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.image-line.com/"
+      ]
+    },
+    {
+      "id": "audacity",
+      "name": "Audacity",
+      "url": "https://www.audacityteam.org/",
+      "category": "create",
+      "description": {
+        "zh": "开源音频编辑器，适合录音、剪辑、格式转换与声音分析。",
+        "en": "An open source editor for recording, cutting, converting and analyzing audio."
+      },
+      "language": "多语言",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "音频编辑",
+        "录音",
+        "audio editor",
+        "recording"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.audacityteam.org/"
+      ]
+    },
+    {
+      "id": "lmms",
+      "name": "LMMS",
+      "url": "https://lmms.io/",
+      "category": "create",
+      "description": {
+        "zh": "使用开源的节奏编辑器、合成器与钢琴卷帘制作音乐。",
+        "en": "Make music with an open source beat editor, synthesizers and piano roll."
+      },
+      "language": "多语言",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "开源",
+        "编曲",
+        "open source",
+        "sequencer"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://lmms.io/",
+        "https://docs.lmms.io/user-manual/getting-started/faq"
+      ]
+    },
+    {
+      "id": "ardour",
+      "name": "Ardour",
+      "url": "https://ardour.org/",
+      "category": "create",
+      "description": {
+        "zh": "专注多轨录音与混音的开源工作站，下载方式与费用因版本而异。",
+        "en": "An open source recording and mixing workstation with download options that vary by build."
+      },
+      "language": "多语言",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "录音",
+        "开源",
+        "recording",
+        "open source"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://ardour.org/"
+      ]
+    },
+    {
+      "id": "suno",
+      "name": "Suno",
+      "url": "https://suno.com/",
+      "category": "ai",
+      "description": {
+        "zh": "通过文字、歌词或音频素材生成和编辑歌曲，使用前核对当前方案与许可。",
+        "en": "Generate and edit songs from text, lyrics or audio; check the current plan and licence."
+      },
+      "language": "多语言",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "AI作曲",
+        "歌曲生成",
+        "AI music",
+        "song generation"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://suno.com/"
+      ]
+    },
+    {
+      "id": "udio",
+      "name": "Udio",
+      "url": "https://www.udio.com/",
+      "category": "ai",
+      "description": {
+        "zh": "通过文字提示生成音乐，编辑与导出能力以当前服务说明为准。",
+        "en": "Generate music from text prompts; check current editing and export availability."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "AI音乐",
+        "提示词",
+        "AI music",
+        "prompts"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.udio.com/",
+        "https://help.udio.com/en/articles/10739104-creating-a-udio-account",
+        "https://help.udio.com/en/articles/10739134-credits-and-credit-limits"
+      ]
+    },
+    {
+      "id": "aiva",
+      "name": "AIVA",
+      "url": "https://www.aiva.ai/",
+      "category": "ai",
+      "description": {
+        "zh": "以风格与创作方向为起点生成配乐和器乐草稿。",
+        "en": "Generate instrumental drafts and scoring ideas from musical styles."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "AI作曲",
+        "配乐",
+        "composition",
+        "scoring"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.aiva.ai/"
+      ]
+    },
+    {
+      "id": "stableaudio",
+      "name": "Stable Audio",
+      "url": "https://stableaudio.com/",
+      "category": "ai",
+      "description": {
+        "zh": "通过文字描述生成音频，按当前产品说明核对长度和使用条件。",
+        "en": "Generate audio from text; check current duration limits and usage terms."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "required",
+      "tags": [
+        "AI音频",
+        "声音生成",
+        "audio generation",
+        "prompts"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://stableaudio.com/",
+        "https://stableaudio.com/guide"
+      ]
+    },
+    {
+      "id": "songstarter",
+      "name": "BandLab SongStarter",
+      "url": "https://www.bandlab.com/songstarter",
+      "category": "ai",
+      "description": {
+        "zh": "生成节奏与和声草稿，再进入编曲工具继续制作。",
+        "en": "Generate rhythm and harmony sketches to continue in a music editor."
+      },
+      "language": "多语言",
+      "cost": "free",
+      "account": "varies",
+      "tags": [
+        "创作灵感",
+        "节奏",
+        "song ideas",
+        "AI music"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.bandlab.com/songstarter"
+      ]
+    },
+    {
+      "id": "acestudio",
+      "name": "ACE Studio",
+      "url": "https://acestudio.ai/",
+      "category": "ai",
+      "description": {
+        "zh": "将歌词与旋律转为AI歌声，并探索声音制作工具。",
+        "en": "Create AI vocals from lyrics and melodies and explore audio production tools."
+      },
+      "language": "多语言",
+      "cost": "mixed",
+      "account": "required",
+      "tags": [
+        "AI歌声",
+        "虚拟歌手",
+        "AI vocals",
+        "singing synthesis"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://acestudio.ai/",
+        "https://acestudio.ai/terms-of-use/",
+        "https://support.acestudio.ai/article/147-ace-studio-ai-credit"
+      ]
+    },
+    {
+      "id": "imslp",
+      "name": "IMSLP",
+      "url": "https://imslp.org/",
+      "category": "scores",
+      "description": {
+        "zh": "按作曲家、作品与配器检索历史乐谱和演奏录音。",
+        "en": "Browse historical scores and recordings by composer, work and instrumentation."
+      },
+      "language": "多语言",
+      "cost": "freemium",
+      "account": "optional",
+      "tags": [
+        "乐谱",
+        "古典",
+        "sheet music",
+        "classical"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://imslp.org/"
+      ]
+    },
+    {
+      "id": "musescore",
+      "name": "MuseScore Studio",
+      "url": "https://musescore.org/",
+      "category": "scores",
+      "description": {
+        "zh": "开源记谱软件，支持MIDI输入与MusicXML交换。",
+        "en": "Open source notation software with MIDI input and MusicXML exchange."
+      },
+      "language": "多语言",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "记谱",
+        "乐谱编辑",
+        "notation",
+        "MusicXML"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://musescore.org/"
+      ]
+    },
+    {
+      "id": "mutopia",
+      "name": "Mutopia Project",
+      "url": "https://www.mutopiaproject.org/",
+      "category": "scores",
+      "description": {
+        "zh": "查找可下载的PDF乐谱、MIDI及LilyPond源文件。",
+        "en": "Find downloadable PDF scores, MIDI files and editable LilyPond sources."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "乐谱",
+        "MIDI",
+        "sheet music",
+        "LilyPond"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.mutopiaproject.org/"
+      ]
+    },
+    {
+      "id": "lilypond",
+      "name": "LilyPond",
+      "url": "https://lilypond.org/",
+      "category": "scores",
+      "description": {
+        "zh": "通过文本描述音乐，生成精细排版的印刷乐谱。",
+        "en": "Create finely engraved scores from text based musical notation."
+      },
+      "language": "多语言",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "乐谱排版",
+        "文本记谱",
+        "engraving",
+        "notation"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://lilypond.org/",
+        "https://lilypond.org/freedom.html"
+      ]
+    },
+    {
+      "id": "flat",
+      "name": "Flat",
+      "url": "https://flat.io/",
+      "category": "scores",
+      "description": {
+        "zh": "在浏览器中写谱、回放，并与他人协作编辑。",
+        "en": "Write, play back and collaboratively edit scores in your browser."
+      },
+      "language": "多语言",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "在线记谱",
+        "协作",
+        "notation",
+        "collaboration"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://flat.io/"
+      ]
+    },
+    {
+      "id": "noteflight",
+      "name": "Noteflight",
+      "url": "https://www.noteflight.com/",
+      "category": "scores",
+      "description": {
+        "zh": "在线创作与分享乐谱，连接音乐学习和协作场景。",
+        "en": "Compose and share scores online for learning and collaboration."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "在线乐谱",
+        "写谱",
+        "notation",
+        "scores"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.noteflight.com/"
+      ]
+    },
+    {
+      "id": "freesound",
+      "name": "Freesound",
+      "url": "https://freesound.org/",
+      "category": "sounds",
+      "description": {
+        "zh": "检索环境声、音效与采样，下载前核对各文件许可。",
+        "en": "Search field recordings, effects and samples; check each file license before use."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "required",
+      "tags": [
+        "音效",
+        "采样",
+        "samples",
+        "field recording"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://freesound.org/"
+      ]
+    },
+    {
+      "id": "freepats",
+      "name": "FreePats",
+      "url": "https://freepats.zenvoid.org/",
+      "category": "sounds",
+      "description": {
+        "zh": "探索开放许可的采样乐器与音色库项目。",
+        "en": "Explore an open collection of sampled instruments and sound banks."
+      },
+      "language": "英文",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "音色库",
+        "采样乐器",
+        "sound banks",
+        "sampled instruments"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://freepats.zenvoid.org/",
+        "https://freepats.zenvoid.org/about.html"
+      ]
+    },
+    {
+      "id": "pianobook",
+      "name": "Pianobook",
+      "url": "https://www.pianobook.co.uk/",
+      "category": "sounds",
+      "description": {
+        "zh": "发现社区制作的采样乐器，留意播放器、下载与许可说明。",
+        "en": "Discover community sampled instruments and check player, download and license details."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "采样乐器",
+        "社区音源",
+        "sample libraries",
+        "instruments"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.pianobook.co.uk/",
+        "https://www.pianobook.co.uk/faq/"
+      ]
+    },
+    {
+      "id": "labs",
+      "name": "Splice INSTRUMENT · LABS",
+      "url": "https://splice.com/instrument/labs-instrument",
+      "category": "sounds",
+      "description": {
+        "zh": "原LABS的官方迁移入口，了解音源播放器与内容方案。",
+        "en": "The official LABS migration hub for the instrument player and its content plans."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "音源",
+        "LABS",
+        "instruments",
+        "sample player"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://splice.com/instrument/labs-instrument",
+        "https://labs.spitfireaudio.com/"
+      ]
+    },
+    {
+      "id": "vital",
+      "name": "Vital",
+      "url": "https://vital.audio/",
+      "category": "plugins",
+      "description": {
+        "zh": "查波表合成器功能、免费版本与预设方案。",
+        "en": "Compare wavetable synthesis features, the free edition and preset plans."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "波表",
+        "合成器",
+        "wavetable",
+        "synthesizer"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://vital.audio/"
+      ]
+    },
+    {
+      "id": "surge",
+      "name": "Surge XT",
+      "url": "https://surge-synthesizer.github.io/",
+      "category": "plugins",
+      "description": {
+        "zh": "开源混合合成器，集合多种振荡、调制与效果工具。",
+        "en": "An open source hybrid synthesizer with varied oscillators, modulation and effects."
+      },
+      "language": "英文",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "合成器",
+        "开源",
+        "synthesizer",
+        "open source"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://surge-synthesizer.github.io/"
+      ]
+    },
+    {
+      "id": "kvr",
+      "name": "KVR Audio",
+      "url": "https://www.kvraudio.com/",
+      "category": "community",
+      "description": {
+        "zh": "查找音频插件、产品动态、用户评测与制作讨论。",
+        "en": "Explore audio plugins, product news, user reviews and production discussions."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "插件",
+        "论坛",
+        "plugins",
+        "forum"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.kvraudio.com/"
+      ]
+    },
+    {
+      "id": "gearspace",
+      "name": "Gearspace",
+      "url": "https://gearspace.com/",
+      "category": "community",
+      "description": {
+        "zh": "围绕录音设备、棚内实践与制作经验展开交流。",
+        "en": "Discuss recording equipment, studio practice and production experience."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "optional",
+      "tags": [
+        "录音设备",
+        "论坛",
+        "studio gear",
+        "forum"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://gearspace.com/"
+      ]
+    },
+    {
+      "id": "vicontrol",
+      "name": "VI-Control",
+      "url": "https://vi-control.net/",
+      "category": "community",
+      "description": {
+        "zh": "面向配乐与虚拟乐器使用者的作品、音源和制作讨论。",
+        "en": "A community for scoring, virtual instruments and composition workflows."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "optional",
+      "tags": [
+        "影视配乐",
+        "音源",
+        "scoring",
+        "virtual instruments"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://vi-control.net/"
+      ]
+    },
+    {
+      "id": "soundonsound",
+      "name": "Sound On Sound",
+      "url": "https://www.soundonsound.com/",
+      "category": "community",
+      "description": {
+        "zh": "阅读录音技术、设备评测与音乐制作专题。",
+        "en": "Read recording techniques, equipment reviews and music production features."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "评测",
+        "录音技术",
+        "reviews",
+        "production"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.soundonsound.com/",
+        "https://www.soundonsound.com/shop/subscriptions",
+        "https://www.soundonsound.com/information/privacy-policy"
+      ]
+    },
+    {
+      "id": "musicbrainz",
+      "name": "MusicBrainz",
+      "url": "https://musicbrainz.org/",
+      "category": "research",
+      "description": {
+        "zh": "查询并协作整理音乐人、发行与录音的结构化资料。",
+        "en": "Look up and collaboratively maintain artist, release and recording metadata."
+      },
+      "language": "多语言",
+      "cost": "open",
+      "account": "optional",
+      "tags": [
+        "音乐资料",
+        "元数据",
+        "metadata",
+        "music database"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://musicbrainz.org/"
+      ]
+    },
+    {
+      "id": "archiveaudio",
+      "name": "Internet Archive Audio",
+      "url": "https://archive.org/details/audio",
+      "category": "research",
+      "description": {
+        "zh": "探索现场录音、历史音频与社区上传的声音档案。",
+        "en": "Explore live recordings, historical audio and community sound archives."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "varies",
+      "tags": [
+        "音频档案",
+        "现场录音",
+        "audio archive",
+        "live recordings"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://archive.org/details/audio",
+        "https://archive.org/about/",
+        "https://help.archive.org/help/audio-and-music-items-a-basic-guide/",
+        "https://help.archive.org/help/downloading-a-basic-guide/"
+      ]
+    },
+    {
+      "id": "nts",
+      "name": "NTS",
+      "url": "https://www.nts.live/",
+      "category": "listen",
+      "description": {
+        "zh": "按风格听独立电台直播、节目回放与DJ选曲。",
+        "en": "Explore independent radio, archived shows and DJ selections by style."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "optional",
+      "tags": [
+        "电台",
+        "DJ",
+        "发现",
+        "radio"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.nts.live/"
+      ]
+    },
+    {
+      "id": "kexp",
+      "name": "KEXP",
+      "url": "https://www.kexp.org/",
+      "category": "listen",
+      "description": {
+        "zh": "听电台、查看播放列表，并观看乐队现场演出。",
+        "en": "Listen to radio, browse playlists and watch live band sessions."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "电台",
+        "现场",
+        "独立音乐",
+        "live"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.kexp.org/"
+      ]
+    },
+    {
+      "id": "lastfm",
+      "name": "Last.fm",
+      "url": "https://www.last.fm/",
+      "category": "listen",
+      "description": {
+        "zh": "记录听歌历史，查歌手资料、相似音乐与演出线索。",
+        "en": "Track listening history and explore artists, similar music and events."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "varies",
+      "tags": [
+        "听歌记录",
+        "发现",
+        "歌手",
+        "scrobbling"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.last.fm/"
+      ]
+    },
+    {
+      "id": "arte-concert",
+      "name": "ARTE Concert",
+      "url": "https://www.arte.tv/en/arte-concert/",
+      "category": "listen",
+      "description": {
+        "zh": "观看古典、爵士、电子与世界音乐的演出影像；节目有地区和时限差异。",
+        "en": "Watch classical, jazz, electronic and world-music performances; availability varies by region and programme."
+      },
+      "language": "多语言",
+      "cost": "free",
+      "account": "optional",
+      "tags": [
+        "音乐会",
+        "演出",
+        "爵士",
+        "concert"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.arte.tv/en/arte-concert/"
+      ]
+    },
+    {
+      "id": "qobuz",
+      "name": "Qobuz",
+      "url": "https://www.qobuz.com/",
+      "category": "listen",
+      "description": {
+        "zh": "寻找音乐流媒体、数字专辑购买与唱片专题文章。",
+        "en": "Find music streaming, digital album purchases and editorial features."
+      },
+      "language": "多语言",
+      "cost": "paid",
+      "account": "required",
+      "tags": [
+        "专辑",
+        "流媒体",
+        "唱片",
+        "streaming"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.qobuz.com/"
+      ]
+    },
+    {
+      "id": "berlin-dch",
+      "name": "柏林爱乐数字音乐厅",
+      "url": "https://www.digitalconcerthall.com/",
+      "category": "listen",
+      "description": {
+        "zh": "观看柏林爱乐音乐会直播、历史演出与访谈。",
+        "en": "Watch Berliner Philharmoniker live concerts, archived performances and interviews."
+      },
+      "language": "多语言",
+      "cost": "paid",
+      "account": "required",
+      "tags": [
+        "古典",
+        "管弦乐",
+        "音乐会",
+        "classical"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.digitalconcerthall.com/"
+      ]
+    },
+    {
+      "id": "kugou",
+      "name": "酷狗音乐",
+      "url": "https://www.kugou.com/",
+      "category": "listen",
+      "description": {
+        "zh": "通过歌手、专辑、榜单与歌单查找歌曲和MV。",
+        "en": "Find songs and music videos through artists, albums, charts and playlists."
+      },
+      "language": "中文",
+      "cost": "freemium",
+      "account": "varies",
+      "tags": [
+        "听歌",
+        "华语",
+        "MV",
+        "Chinese music"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.kugou.com/"
+      ]
+    },
+    {
+      "id": "ncpa",
+      "name": "国家大剧院",
+      "url": "https://www.chncpa.org/",
+      "category": "listen",
+      "description": {
+        "zh": "查演出日历、购票入口、名家名曲与艺术微课堂。",
+        "en": "Find performance schedules, tickets, concert features and arts-education videos."
+      },
+      "language": "中文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "音乐会",
+        "歌剧",
+        "演出",
+        "艺术教育"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.chncpa.org/"
+      ]
+    },
+    {
+      "id": "justinguitar",
+      "name": "JustinGuitar",
+      "url": "https://www.justinguitar.com/",
+      "category": "practice",
+      "description": {
+        "zh": "按入门课程学习吉他和弦、节奏与练习安排；网站课程和应用产品分开查看。",
+        "en": "Follow guitar courses covering chords, rhythm and practice; distinguish website lessons from app products."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "optional",
+      "tags": [
+        "吉他",
+        "练习",
+        "入门",
+        "guitar"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.justinguitar.com/",
+        "https://www.justinguitar.com/signup/free-beginner-course"
+      ]
+    },
+    {
+      "id": "fender-play",
+      "name": "Fender Play",
+      "url": "https://www.fender.com/play",
+      "category": "practice",
+      "description": {
+        "zh": "查找吉他、贝斯与尤克里里的分级视频课程和练习。",
+        "en": "Find graded guitar, bass and ukulele video lessons and exercises."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "required",
+      "tags": [
+        "吉他",
+        "贝斯",
+        "尤克里里",
+        "lessons"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.fender.com/play"
+      ]
+    },
+    {
+      "id": "pianote",
+      "name": "Pianote",
+      "url": "https://www.pianote.com/",
+      "category": "practice",
+      "description": {
+        "zh": "查钢琴课程、和弦与视奏资料，以及公开教学文章。",
+        "en": "Explore piano courses, chord and sight-reading resources, and public lessons."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "钢琴",
+        "视奏",
+        "和弦",
+        "piano"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.pianote.com/"
+      ]
+    },
+    {
+      "id": "flowkey",
+      "name": "flowkey",
+      "url": "https://www.flowkey.com/en",
+      "category": "practice",
+      "description": {
+        "zh": "跟随钢琴示范与乐谱练曲，使用分手、慢速和循环练习功能。",
+        "en": "Practise piano with video and notation using separate-hand, slow and loop modes."
+      },
+      "language": "多语言",
+      "cost": "paid",
+      "account": "required",
+      "tags": [
+        "钢琴",
+        "练曲",
+        "识谱",
+        "piano"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.flowkey.com/en"
+      ]
+    },
+    {
+      "id": "classics-for-kids",
+      "name": "Classics for Kids",
+      "url": "https://www.classicsforkids.com/",
+      "category": "learn",
+      "description": {
+        "zh": "用作曲家介绍、音乐游戏与教师教案开展古典音乐启蒙。",
+        "en": "Introduce classical music through composer features, games and classroom resources."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "儿童",
+        "古典",
+        "教师",
+        "启蒙"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.classicsforkids.com/"
+      ]
+    },
+    {
+      "id": "carnegie-education",
+      "name": "Carnegie Hall Education",
+      "url": "https://www.carnegiehall.org/Education",
+      "category": "learn",
+      "description": {
+        "zh": "寻找面向教师、家庭和青年音乐人的艺术教育项目与资料。",
+        "en": "Find arts-education resources and programmes for teachers, families and young musicians."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "音乐教育",
+        "教师",
+        "儿童",
+        "education"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.carnegiehall.org/Education"
+      ]
+    },
+    {
+      "id": "lightnote",
+      "name": "Lightnote",
+      "url": "https://www.lightnote.co/",
+      "category": "learn",
+      "description": {
+        "zh": "用可听可看的交互课程认识声音、音阶与和弦。",
+        "en": "Study sound, scales and chords through interactive visual and audio lessons."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "varies",
+      "tags": [
+        "乐理",
+        "交互",
+        "音阶",
+        "theory"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.lightnote.co/"
+      ]
+    },
+    {
+      "id": "hooktheory",
+      "name": "Hooktheory",
+      "url": "https://www.hooktheory.com/",
+      "category": "learn",
+      "description": {
+        "zh": "查歌曲和声分析，用Hookpad组织旋律与和弦，并做听辨练习。",
+        "en": "Explore song-harmony analyses, write melodies and chords in Hookpad, and practise ear training."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "varies",
+      "tags": [
+        "和弦",
+        "写歌",
+        "和声",
+        "analysis"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.hooktheory.com/"
+      ]
+    },
+    {
+      "id": "sight-reading-factory",
+      "name": "Sight Reading Factory",
+      "url": "https://www.sightreadingfactory.com/",
+      "category": "practice",
+      "description": {
+        "zh": "按乐器与难度生成视奏、视唱练习，适合个人和课堂训练。",
+        "en": "Generate sight-reading and sight-singing exercises by instrument and difficulty."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "required",
+      "tags": [
+        "视奏",
+        "视唱",
+        "课堂",
+        "sight-reading"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.sightreadingfactory.com/"
+      ]
+    },
+    {
+      "id": "berklee-online",
+      "name": "Berklee Online",
+      "url": "https://www.berklee.edu/berklee-online",
+      "category": "learn",
+      "description": {
+        "zh": "查看伯克利在线音乐课程、证书与学位项目及学习资料。",
+        "en": "Explore Berklee online music courses, certificates, degree programmes and learning resources."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "课程",
+        "制作",
+        "写歌",
+        "education"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.berklee.edu/berklee-online"
+      ]
+    },
+    {
+      "id": "chrome-music-lab",
+      "name": "Chrome Music Lab",
+      "url": "https://musiclab.chromeexperiments.com/",
+      "category": "learn",
+      "description": {
+        "zh": "在浏览器中用声音实验认识节奏、旋律、频谱和共振。",
+        "en": "Explore rhythm, melody, spectra and resonance through browser sound experiments."
+      },
+      "language": "多语言",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "儿童",
+        "乐理",
+        "声音实验",
+        "interactive"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://musiclab.chromeexperiments.com/"
+      ]
+    },
+    {
+      "id": "soundgym",
+      "name": "SoundGym",
+      "url": "https://www.soundgym.co/",
+      "category": "learn",
+      "description": {
+        "zh": "练习制作听辨，包括频率、EQ、动态与立体声相关任务。",
+        "en": "Train production listening with exercises involving frequency, EQ, dynamics and stereo sound."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "混音",
+        "听辨",
+        "EQ",
+        "ear training"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.soundgym.co/"
+      ]
+    },
+    {
+      "id": "tonegym",
+      "name": "ToneGym",
+      "url": "https://www.tonegym.co/",
+      "category": "learn",
+      "description": {
+        "zh": "通过音程、和弦、节奏和视唱类练习训练音乐听觉。",
+        "en": "Train musical listening through intervals, chords, rhythm and sight-singing exercises."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "练耳",
+        "音程",
+        "节奏",
+        "ear training"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.tonegym.co/"
+      ]
+    },
+    {
+      "id": "train-your-ears",
+      "name": "TrainYourEars",
+      "url": "https://www.trainyourears.com/",
+      "category": "learn",
+      "description": {
+        "zh": "用EQ听辨软件练习识别频率和均衡变化。",
+        "en": "Practise identifying frequency and equalization changes with EQ ear-training software."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "varies",
+      "tags": [
+        "混音",
+        "频率",
+        "EQ",
+        "training"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.trainyourears.com/"
+      ]
+    },
+    {
+      "id": "bandlab",
+      "name": "BandLab Studio",
+      "url": "https://www.bandlab.com/",
+      "category": "create",
+      "description": {
+        "zh": "在网页或移动端录音、编曲、混音并与他人协作。",
+        "en": "Record, arrange, mix and collaborate in a browser or mobile studio."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "在线编曲",
+        "录音",
+        "协作",
+        "DAW"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.bandlab.com/"
+      ]
+    },
+    {
+      "id": "soundtrap",
+      "name": "Soundtrap",
+      "url": "https://www.soundtrap.com/musicmakers",
+      "category": "create",
+      "description": {
+        "zh": "在浏览器中录音、编辑MIDI并协作完成音乐工程。",
+        "en": "Record audio, edit MIDI and collaborate on music projects in the browser."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "在线编曲",
+        "MIDI",
+        "协作",
+        "DAW"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.soundtrap.com/musicmakers"
+      ]
+    },
+    {
+      "id": "logic-pro",
+      "name": "Logic Pro",
+      "url": "https://www.apple.com/logic-pro/",
+      "category": "create",
+      "description": {
+        "zh": "查看Mac与iPad音乐制作软件的录音、编曲、乐器和效果器功能。",
+        "en": "Explore recording, arranging, instruments and effects in Apple's Mac and iPad music software."
+      },
+      "language": "多语言",
+      "cost": "paid",
+      "account": "varies",
+      "tags": [
+        "Mac",
+        "iPad",
+        "录音",
+        "DAW"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.apple.com/logic-pro/"
+      ]
+    },
+    {
+      "id": "cubase",
+      "name": "Cubase",
+      "url": "https://www.steinberg.net/cubase/",
+      "category": "create",
+      "description": {
+        "zh": "查看音频录制、MIDI编曲、混音功能和各版本差异。",
+        "en": "Explore audio recording, MIDI arranging, mixing and edition differences."
+      },
+      "language": "多语言",
+      "cost": "paid",
+      "account": "required",
+      "tags": [
+        "录音",
+        "MIDI",
+        "编曲",
+        "DAW"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.steinberg.net/cubase/",
+        "https://www.steinberg.net/cubase/compare-editions/"
+      ]
+    },
+    {
+      "id": "reason",
+      "name": "Reason",
+      "url": "https://www.reasonstudios.com/",
+      "category": "create",
+      "description": {
+        "zh": "通过机架乐器、效果器与音序工作流组织电子音乐制作。",
+        "en": "Build music using rack instruments, effects and sequencing workflows."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "varies",
+      "tags": [
+        "合成器",
+        "机架",
+        "电子音乐",
+        "DAW"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.reasonstudios.com/"
+      ]
+    },
+    {
+      "id": "waveform-free",
+      "name": "Waveform Free",
+      "url": "https://www.tracktion.com/products/waveform-free",
+      "category": "create",
+      "description": {
+        "zh": "获取免费录音编曲软件，并核对扩展功能和付费版本区别。",
+        "en": "Get a free recording and arranging application and compare expansions and paid editions."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "免费软件",
+        "编曲",
+        "录音",
+        "DAW"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.tracktion.com/products/waveform-free"
+      ]
+    },
+    {
+      "id": "ocenaudio",
+      "name": "ocenaudio",
+      "url": "https://www.ocenaudio.com/",
+      "category": "create",
+      "description": {
+        "zh": "剪辑单个音频文件，查看波形并试听效果处理。",
+        "en": "Edit individual audio files, inspect waveforms and preview processing."
+      },
+      "language": "多语言",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "音频编辑",
+        "剪辑",
+        "波形",
+        "editor"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.ocenaudio.com/"
+      ]
+    },
+    {
+      "id": "vcv-rack",
+      "name": "VCV Rack",
+      "url": "https://vcvrack.com/",
+      "category": "plugins",
+      "description": {
+        "zh": "搭建虚拟模块合成器，学习振荡、控制电压和信号连接。",
+        "en": "Build virtual modular synthesizers and study oscillation, control voltage and signal routing."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "模块合成",
+        "合成器",
+        "声音设计",
+        "modular"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://vcvrack.com/"
+      ]
+    },
+    {
+      "id": "sonic-pi",
+      "name": "Sonic Pi",
+      "url": "https://sonic-pi.net/",
+      "category": "create",
+      "description": {
+        "zh": "通过代码编写音符、节奏与循环，练习实时编程音乐。",
+        "en": "Write notes, rhythms and loops in code and practise live-coded music."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "编程音乐",
+        "循环",
+        "教育",
+        "live coding"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://sonic-pi.net/"
+      ]
+    },
+    {
+      "id": "supercollider",
+      "name": "SuperCollider",
+      "url": "https://supercollider.github.io/",
+      "category": "create",
+      "description": {
+        "zh": "用编程语言和实时音频引擎研究合成、算法作曲与声音处理。",
+        "en": "Use a programming language and real-time audio engine for synthesis and algorithmic composition."
+      },
+      "language": "英文",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "算法作曲",
+        "合成",
+        "编程",
+        "audio programming"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://supercollider.github.io/"
+      ]
+    },
+    {
+      "id": "mixxx",
+      "name": "Mixxx",
+      "url": "https://mixxx.org/",
+      "category": "create",
+      "description": {
+        "zh": "使用数字唱盘、节拍同步和混音工具练习DJ演出。",
+        "en": "Practise DJ performance using digital decks, beat synchronization and mixing tools."
+      },
+      "language": "多语言",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "DJ",
+        "混音",
+        "现场",
+        "open source"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://mixxx.org/"
+      ]
+    },
+    {
+      "id": "beepbox",
+      "name": "BeepBox",
+      "url": "https://www.beepbox.co/",
+      "category": "create",
+      "description": {
+        "zh": "在浏览器中写短旋律和多轨音型，通过链接保存和分享作品。",
+        "en": "Sketch melodies and multi-track patterns in the browser and share them by URL."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "浏览器编曲",
+        "游戏音乐",
+        "旋律",
+        "sequencer"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.beepbox.co/"
+      ]
+    },
+    {
+      "id": "online-sequencer",
+      "name": "Online Sequencer",
+      "url": "https://onlinesequencer.net/",
+      "category": "midi",
+      "description": {
+        "zh": "用钢琴卷帘编写音符、调整音色并浏览社区分享的音序。",
+        "en": "Write notes in a piano roll, adjust sounds and browse community sequences."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "optional",
+      "tags": [
+        "MIDI",
+        "钢琴卷帘",
+        "在线编曲",
+        "sequencer"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://onlinesequencer.net/"
+      ]
+    },
+    {
+      "id": "pro-tools",
+      "name": "Pro Tools",
+      "url": "https://www.avid.com/pro-tools",
+      "category": "create",
+      "description": {
+        "zh": "查看录音、音频编辑、混音与后期制作工作流及软件版本。",
+        "en": "Explore recording, editing, mixing and post-production workflows and software editions."
+      },
+      "language": "多语言",
+      "cost": "paid",
+      "account": "required",
+      "tags": [
+        "录音",
+        "混音",
+        "音频后期",
+        "DAW"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.avid.com/pro-tools"
+      ]
+    },
+    {
+      "id": "bitwig",
+      "name": "Bitwig Studio",
+      "url": "https://www.bitwig.com/",
+      "category": "create",
+      "description": {
+        "zh": "结合时间线、片段启动与模块化调制进行编曲和演出。",
+        "en": "Arrange and perform using a timeline, clip launching and modular modulation."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "varies",
+      "tags": [
+        "电子音乐",
+        "现场",
+        "调制",
+        "DAW"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.bitwig.com/"
+      ]
+    },
+    {
+      "id": "renoise",
+      "name": "Renoise",
+      "url": "https://www.renoise.com/",
+      "category": "create",
+      "description": {
+        "zh": "用Tracker音序、采样与效果处理制作音乐。",
+        "en": "Produce music with tracker sequencing, samples and audio processing."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "varies",
+      "tags": [
+        "Tracker",
+        "采样",
+        "编曲",
+        "sequencer"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.renoise.com/"
+      ]
+    },
+    {
+      "id": "dorico",
+      "name": "Dorico",
+      "url": "https://www.steinberg.net/dorico/",
+      "category": "scores",
+      "description": {
+        "zh": "创作、排版和回放乐谱，按需求选择免费SE或其他版本。",
+        "en": "Compose, engrave and play scores, choosing the free SE or another edition for your needs."
+      },
+      "language": "多语言",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "记谱",
+        "总谱",
+        "MusicXML",
+        "notation"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.steinberg.net/dorico/",
+        "https://www.steinberg.net/dorico/se"
+      ]
+    },
+    {
+      "id": "soundslice",
+      "name": "Soundslice",
+      "url": "https://www.soundslice.com/",
+      "category": "practice",
+      "description": {
+        "zh": "把乐谱与真实录音或视频同步，进行慢速、循环和扒谱练习。",
+        "en": "Synchronize notation with recordings or video for slow practice, loops and transcription."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "varies",
+      "tags": [
+        "乐谱同步",
+        "练曲",
+        "扒谱",
+        "transcription"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.soundslice.com/"
+      ]
+    },
+    {
+      "id": "songsterr",
+      "name": "Songsterr",
+      "url": "https://www.songsterr.com/",
+      "category": "practice",
+      "description": {
+        "zh": "查找带节奏的吉他、贝斯和鼓谱，并跟随谱面回放。",
+        "en": "Find rhythmic guitar, bass and drum tabs and follow their playback."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "optional",
+      "tags": [
+        "吉他谱",
+        "贝斯谱",
+        "鼓谱",
+        "tabs"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.songsterr.com/"
+      ]
+    },
+    {
+      "id": "denemo",
+      "name": "Denemo",
+      "url": "https://www.denemo.org/",
+      "category": "scores",
+      "description": {
+        "zh": "用键盘或MIDI输入乐谱，并通过LilyPond排版。",
+        "en": "Enter notation from a keyboard or MIDI controller and engrave it with LilyPond."
+      },
+      "language": "英文",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "记谱",
+        "MIDI输入",
+        "排版",
+        "notation"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.denemo.org/"
+      ]
+    },
+    {
+      "id": "frescobaldi",
+      "name": "Frescobaldi",
+      "url": "https://frescobaldi.org/",
+      "category": "scores",
+      "description": {
+        "zh": "编辑LilyPond乐谱文本，结合预览与MIDI功能检查作品。",
+        "en": "Edit LilyPond notation text and check scores with preview and MIDI features."
+      },
+      "language": "英文",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "LilyPond",
+        "乐谱文本",
+        "排版",
+        "editor"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://frescobaldi.org/"
+      ]
+    },
+    {
+      "id": "noteperformer",
+      "name": "NotePerformer",
+      "url": "https://www.noteperformer.com/",
+      "category": "plugins",
+      "description": {
+        "zh": "为兼容的记谱软件提供管弦乐回放；安装前核对支持版本。",
+        "en": "Add orchestral playback to compatible notation applications; check supported versions before installation."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "varies",
+      "tags": [
+        "总谱回放",
+        "管弦乐",
+        "记谱",
+        "playback"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.noteperformer.com/"
+      ]
+    },
+    {
+      "id": "midi-association",
+      "name": "MIDI Association",
+      "url": "https://midi.org/",
+      "category": "midi",
+      "description": {
+        "zh": "查MIDI规范、MIDI 2.0资料、兼容性教育文章与行业活动。",
+        "en": "Find MIDI specifications, MIDI 2.0 resources, educational material and industry events."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "MIDI规范",
+        "MIDI2",
+        "开发",
+        "standards"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://midi.org/"
+      ]
+    },
+    {
+      "id": "basic-pitch",
+      "name": "Spotify Basic Pitch",
+      "url": "https://basicpitch.spotify.com/",
+      "category": "midi",
+      "description": {
+        "zh": "把单件乐器录音转换成可继续编辑的MIDI，并核对转写结果。",
+        "en": "Convert an instrument recording into editable MIDI and review the transcription."
+      },
+      "language": "英文",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "音频转MIDI",
+        "转写",
+        "开源",
+        "transcription"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://basicpitch.spotify.com/"
+      ]
+    },
+    {
+      "id": "polyphone",
+      "name": "Polyphone",
+      "url": "https://www.polyphone.io/",
+      "category": "sounds",
+      "description": {
+        "zh": "编辑SoundFont，设置采样分区并查看音色库与使用文档。",
+        "en": "Edit SoundFonts, configure sample zones and browse banks and documentation."
+      },
+      "language": "多语言",
+      "cost": "free",
+      "account": "optional",
+      "tags": [
+        "SoundFont",
+        "SF2",
+        "采样编辑",
+        "sound bank"
+      ],
+      "featured": true,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.polyphone.io/"
+      ]
+    },
+    {
+      "id": "sfz-format",
+      "name": "SFZ Format",
+      "url": "https://sfzformat.com/",
+      "category": "sounds",
+      "description": {
+        "zh": "查SFZ语法、操作码、调制和采样乐器制作教程。",
+        "en": "Look up SFZ syntax, opcodes, modulation and sampled-instrument tutorials."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "SFZ",
+        "采样",
+        "音源制作",
+        "documentation"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://sfzformat.com/"
+      ]
+    },
+    {
+      "id": "lakh-midi",
+      "name": "Lakh MIDI Dataset",
+      "url": "https://colinraffel.com/projects/lmd/",
+      "category": "midi",
+      "description": {
+        "zh": "查看研究用MIDI数据集、文件说明、匹配数据与来源许可说明。",
+        "en": "Read documentation for a research MIDI dataset, matched data and source-licence information."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "MIDI数据集",
+        "研究",
+        "检索",
+        "dataset"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://colinraffel.com/projects/lmd/"
+      ]
+    },
+    {
+      "id": "giant-midi-piano",
+      "name": "GiantMIDI-Piano",
+      "url": "https://github.com/bytedance/GiantMIDI-Piano",
+      "category": "midi",
+      "description": {
+        "zh": "查钢琴MIDI研究数据、元数据和论文相关说明。",
+        "en": "Explore piano-MIDI research data, metadata and accompanying paper documentation."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "钢琴",
+        "MIDI数据集",
+        "研究",
+        "dataset"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://github.com/bytedance/GiantMIDI-Piano"
+      ]
+    },
+    {
+      "id": "music21",
+      "name": "music21",
+      "url": "https://music21.org/music21docs/",
+      "category": "research",
+      "description": {
+        "zh": "用Python读取乐谱与MIDI，分析音高、和弦和音乐结构。",
+        "en": "Use Python to read scores and MIDI and analyse pitches, chords and musical structure."
+      },
+      "language": "英文",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "Python",
+        "MIDI",
+        "音乐分析",
+        "research"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://music21.org/music21docs/"
+      ]
+    },
+    {
+      "id": "tonejs",
+      "name": "Tone.js",
+      "url": "https://tonejs.github.io/",
+      "category": "research",
+      "description": {
+        "zh": "为网页音乐应用编写合成器、效果器与节奏调度。",
+        "en": "Build synthesizers, effects and musical scheduling for browser applications."
+      },
+      "language": "英文",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "Web Audio",
+        "开发",
+        "合成器",
+        "JavaScript"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://tonejs.github.io/"
+      ]
+    },
+    {
+      "id": "native-instruments",
+      "name": "Native Instruments",
+      "url": "https://www.native-instruments.com/",
+      "category": "plugins",
+      "description": {
+        "zh": "按乐器与用途查音源、采样器、效果器和相关硬件。",
+        "en": "Browse instruments, samplers, effects and related hardware by use."
+      },
+      "language": "多语言",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "Kontakt",
+        "采样器",
+        "音源",
+        "plugins"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.native-instruments.com/"
+      ]
+    },
+    {
+      "id": "uhe",
+      "name": "u-he",
+      "url": "https://u-he.com/",
+      "category": "plugins",
+      "description": {
+        "zh": "查软件合成器、效果器、预设与使用手册。",
+        "en": "Explore software synthesizers, effects, presets and manuals."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "合成器",
+        "预设",
+        "效果器",
+        "synthesizer"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://u-he.com/"
+      ]
+    },
+    {
+      "id": "fabfilter",
+      "name": "FabFilter",
+      "url": "https://www.fabfilter.com/",
+      "category": "plugins",
+      "description": {
+        "zh": "查EQ、压缩、限制与混响插件，以及相应教学和手册。",
+        "en": "Find EQ, compression, limiting and reverb plug-ins with tutorials and manuals."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "varies",
+      "tags": [
+        "EQ",
+        "压缩",
+        "混响",
+        "plugins"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.fabfilter.com/"
+      ]
+    },
+    {
+      "id": "voxengo",
+      "name": "Voxengo",
+      "url": "https://www.voxengo.com/",
+      "category": "plugins",
+      "description": {
+        "zh": "查频谱分析、音频处理与采样率转换插件。",
+        "en": "Find spectrum analysis, audio-processing and sample-rate-conversion plug-ins."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "频谱",
+        "重采样",
+        "效果器",
+        "plugins"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.voxengo.com/"
+      ]
+    },
+    {
+      "id": "plugin-boutique",
+      "name": "Plugin Boutique",
+      "url": "https://www.pluginboutique.com/",
+      "category": "plugins",
+      "description": {
+        "zh": "按类型与平台比较音源、效果器、预设和插件产品。",
+        "en": "Browse instruments, effects, presets and plug-in products by type and platform."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "required",
+      "tags": [
+        "插件商店",
+        "音源",
+        "效果器",
+        "store"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.pluginboutique.com/"
+      ]
+    },
+    {
+      "id": "plugins4free",
+      "name": "Plugins 4 Free",
+      "url": "https://plugins4free.com/",
+      "category": "plugins",
+      "description": {
+        "zh": "按乐器、效果和系统检索免费插件，并查看开发者与格式信息。",
+        "en": "Find free plug-ins by instrument, effect and system with developer and format details."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "免费插件",
+        "VST",
+        "效果器",
+        "plugins"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://plugins4free.com/"
+      ]
+    },
+    {
+      "id": "spitfire-audio",
+      "name": "Spitfire Audio",
+      "url": "https://www.spitfireaudio.com/",
+      "category": "sounds",
+      "description": {
+        "zh": "按弦乐、铜管、木管、合唱等类别选择采样音源。",
+        "en": "Browse sampled instruments by strings, brass, woodwinds, choir and other families."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "管弦乐",
+        "采样",
+        "合唱",
+        "libraries"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.spitfireaudio.com/"
+      ]
+    },
+    {
+      "id": "orchestral-tools",
+      "name": "Orchestral Tools",
+      "url": "https://www.orchestraltools.com/",
+      "category": "sounds",
+      "description": {
+        "zh": "查管弦乐、民族乐器与声音设计音源及演示。",
+        "en": "Explore orchestral, folk-instrument and sound-design libraries and demonstrations."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "管弦乐",
+        "民族乐器",
+        "采样",
+        "libraries"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.orchestraltools.com/"
+      ]
+    },
+    {
+      "id": "decent-samples",
+      "name": "Decent Samples",
+      "url": "https://www.decentsamples.com/",
+      "category": "sounds",
+      "description": {
+        "zh": "获取Decent Sampler，并查相应免费和付费采样乐器。",
+        "en": "Get Decent Sampler and explore free and paid sampled instruments for it."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "Decent Sampler",
+        "采样",
+        "免费音源",
+        "sampler"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.decentsamples.com/"
+      ]
+    },
+    {
+      "id": "samplicity",
+      "name": "Samplicity",
+      "url": "https://samplicity.com/",
+      "category": "sounds",
+      "description": {
+        "zh": "查空间、混响插件与相关使用说明和演示。",
+        "en": "Explore room and reverb plug-ins, documentation and demonstrations."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "varies",
+      "tags": [
+        "混响",
+        "空间",
+        "IR",
+        "reverb"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://samplicity.com/"
+      ]
+    },
+    {
+      "id": "airwindows",
+      "name": "Airwindows",
+      "url": "https://www.airwindows.com/",
+      "category": "plugins",
+      "description": {
+        "zh": "按处理用途寻找轻量音频插件，配合作者说明和示范使用。",
+        "en": "Find lightweight audio processors with explanations and demonstrations from their developer."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "免费插件",
+        "饱和",
+        "混响",
+        "plugins"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.airwindows.com/"
+      ]
+    },
+    {
+      "id": "izotope",
+      "name": "iZotope",
+      "url": "https://www.izotope.com/",
+      "category": "plugins",
+      "description": {
+        "zh": "查录音修复、混音、母带插件与制作教学资料。",
+        "en": "Find audio-restoration, mixing and mastering plug-ins and learning resources."
+      },
+      "language": "多语言",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "音频修复",
+        "母带",
+        "混音",
+        "plugins"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.izotope.com/"
+      ]
+    },
+    {
+      "id": "audio-damage",
+      "name": "Audio Damage",
+      "url": "https://www.audiodamage.com/",
+      "category": "plugins",
+      "description": {
+        "zh": "寻找合成器、延迟、混响与实验性声音处理插件。",
+        "en": "Explore synthesizers, delays, reverbs and experimental audio processors."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "varies",
+      "tags": [
+        "效果器",
+        "声音设计",
+        "合成器",
+        "plugins"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.audiodamage.com/"
+      ]
+    },
+    {
+      "id": "rism-online",
+      "name": "RISM Online",
+      "url": "https://rism.online/",
+      "category": "research",
+      "description": {
+        "zh": "检索图书馆和档案馆收藏的音乐手稿、早期印谱及相关文献。",
+        "en": "Search musical manuscripts, historical prints and related sources held by libraries and archives."
+      },
+      "language": "多语言",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "音乐史",
+        "手稿",
+        "文献",
+        "catalogue"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://rism.online/",
+        "https://rism.info/"
+      ]
+    },
+    {
+      "id": "mdz",
+      "name": "巴伐利亚数字化中心 MDZ",
+      "url": "https://www.digitale-sammlungen.de/en/",
+      "category": "research",
+      "description": {
+        "zh": "检索历史数字文献与馆藏，结合题名和作曲家寻找乐谱资料。",
+        "en": "Search digitized historical collections, using titles and composers to locate score material."
+      },
+      "language": "多语言",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "数字馆藏",
+        "历史乐谱",
+        "文献",
+        "archive"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.digitale-sammlungen.de/en/"
+      ]
+    },
+    {
+      "id": "ismir",
+      "name": "ISMIR",
+      "url": "https://ismir.net/",
+      "category": "research",
+      "description": {
+        "zh": "查音乐信息检索研究、会议、社群和教育资料。",
+        "en": "Find music-information-retrieval research, conferences, community and education resources."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "音乐检索",
+        "学术",
+        "研究",
+        "MIR"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://ismir.net/"
+      ]
+    },
+    {
+      "id": "mei",
+      "name": "Music Encoding Initiative",
+      "url": "https://music-encoding.org/",
+      "category": "research",
+      "description": {
+        "zh": "查MEI数字乐谱编码、相关项目、会议与社区资料。",
+        "en": "Explore MEI music encoding, projects, conferences and community resources."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "optional",
+      "tags": [
+        "数字乐谱",
+        "MEI",
+        "研究",
+        "encoding"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://music-encoding.org/"
+      ]
+    },
+    {
+      "id": "aes",
+      "name": "Audio Engineering Society",
+      "url": "https://aes.org/",
+      "category": "research",
+      "description": {
+        "zh": "查音频工程会议、论文、技术活动与标准相关入口。",
+        "en": "Find audio-engineering conferences, papers, technical events and standards resources."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "varies",
+      "tags": [
+        "音频工程",
+        "论文",
+        "标准",
+        "research"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://aes.org/"
+      ]
+    },
+    {
+      "id": "creative-commons",
+      "name": "Creative Commons",
+      "url": "https://creativecommons.org/",
+      "category": "release",
+      "description": {
+        "zh": "查CC许可、公共领域工具与署名、改编和使用条件说明。",
+        "en": "Find CC licences, public-domain tools and guidance on credit, adaptations and reuse."
+      },
+      "language": "多语言",
+      "cost": "free",
+      "account": "none",
+      "tags": [
+        "版权",
+        "CC",
+        "公有领域",
+        "licensing"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://creativecommons.org/"
+      ]
+    },
+    {
+      "id": "music-notation-w3c",
+      "name": "W3C Music Notation Community Group",
+      "url": "https://www.w3.org/community/music-notation/",
+      "category": "research",
+      "description": {
+        "zh": "查MusicXML、SMuFL与MNX等数字记谱规范及社区讨论。",
+        "en": "Follow MusicXML, SMuFL, MNX and related notation-format work and discussions."
+      },
+      "language": "英文",
+      "cost": "free",
+      "account": "optional",
+      "tags": [
+        "MusicXML",
+        "SMuFL",
+        "标准",
+        "notation"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.w3.org/community/music-notation/"
+      ]
+    },
+    {
+      "id": "distrokid",
+      "name": "DistroKid",
+      "url": "https://distrokid.com/",
+      "category": "release",
+      "description": {
+        "zh": "查看独立音乐数字发行、平台上架与发行管理服务。",
+        "en": "Explore digital music distribution, platform delivery and release management."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "required",
+      "tags": [
+        "音乐发行",
+        "独立音乐",
+        "上架",
+        "distribution"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://distrokid.com/"
+      ]
+    },
+    {
+      "id": "tunecore",
+      "name": "TuneCore",
+      "url": "https://www.tunecore.com/",
+      "category": "release",
+      "description": {
+        "zh": "查数字发行、词曲管理及艺人服务的适用范围和流程。",
+        "en": "Explore digital distribution, publishing administration and artist services."
+      },
+      "language": "多语言",
+      "cost": "paid",
+      "account": "required",
+      "tags": [
+        "数字发行",
+        "词曲版权",
+        "艺人",
+        "distribution"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.tunecore.com/"
+      ]
+    },
+    {
+      "id": "cdbaby",
+      "name": "CD Baby",
+      "url": "https://cdbaby.com/",
+      "category": "release",
+      "description": {
+        "zh": "了解数字发行、实体唱片和音乐授权相关服务。",
+        "en": "Explore digital distribution, physical releases and music-licensing services."
+      },
+      "language": "英文",
+      "cost": "paid",
+      "account": "required",
+      "tags": [
+        "音乐发行",
+        "唱片",
+        "授权",
+        "distribution"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://cdbaby.com/"
+      ]
+    },
+    {
+      "id": "spotify-artists",
+      "name": "Spotify for Artists",
+      "url": "https://artists.spotify.com/home",
+      "category": "release",
+      "description": {
+        "zh": "查看艺人后台、受众数据、推广与发行准备资料。",
+        "en": "Find artist-management tools, audience data and release-preparation resources."
+      },
+      "language": "多语言",
+      "cost": "free",
+      "account": "varies",
+      "tags": [
+        "艺人后台",
+        "发行",
+        "推广",
+        "analytics"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://artists.spotify.com/home"
+      ]
+    },
+    {
+      "id": "moises",
+      "name": "Moises",
+      "url": "https://moises.ai/",
+      "category": "ai",
+      "description": {
+        "zh": "用分轨、速度与调性相关工具辅助练习、制作和协作。",
+        "en": "Use stem, tempo and key tools to support practice, production and collaboration."
+      },
+      "language": "多语言",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "分轨",
+        "伴奏",
+        "练习",
+        "stems"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://moises.ai/"
+      ]
+    },
+    {
+      "id": "lalalai",
+      "name": "LALAL.AI",
+      "url": "https://www.lalal.ai/",
+      "category": "ai",
+      "description": {
+        "zh": "查人声、乐器分离及录音清理工具，按处理任务选择入口。",
+        "en": "Find vocal and instrument separation and recording-cleanup tools by task."
+      },
+      "language": "多语言",
+      "cost": "freemium",
+      "account": "varies",
+      "tags": [
+        "人声分离",
+        "分轨",
+        "去噪",
+        "separation"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.lalal.ai/"
+      ]
+    },
+    {
+      "id": "fadr",
+      "name": "Fadr",
+      "url": "https://fadr.com/",
+      "category": "ai",
+      "description": {
+        "zh": "进行分轨、混音改编，并查看文字生成乐器与鼓组工具。",
+        "en": "Separate stems, create remixes and explore text-driven instrument and drum tools."
+      },
+      "language": "英文",
+      "cost": "freemium",
+      "account": "required",
+      "tags": [
+        "分轨",
+        "Remix",
+        "鼓组",
+        "stems"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://fadr.com/"
+      ]
+    },
+    {
+      "id": "kits-ai",
+      "name": "Kits AI",
+      "url": "https://www.kits.ai/",
+      "category": "ai",
+      "description": {
+        "zh": "查看AI歌声与音频工具、声音选择及相应使用条件。",
+        "en": "Explore AI vocal and audio tools, available voices and their usage terms."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "required",
+      "tags": [
+        "AI人声",
+        "歌声",
+        "音频处理",
+        "vocals"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://www.kits.ai/"
+      ]
+    },
+    {
+      "id": "magenta",
+      "name": "Magenta",
+      "url": "https://magenta.withgoogle.com/",
+      "category": "ai",
+      "description": {
+        "zh": "查音乐机器学习研究、演示、插件与模型项目。",
+        "en": "Explore music machine-learning research, demos, plug-ins and model projects."
+      },
+      "language": "英文",
+      "cost": "open",
+      "account": "none",
+      "tags": [
+        "音乐生成",
+        "研究",
+        "MIDI",
+        "AI"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://magenta.withgoogle.com/"
+      ]
+    },
+    {
+      "id": "audiocraft",
+      "name": "AudioCraft / MusicGen",
+      "url": "https://github.com/facebookresearch/audiocraft",
+      "category": "ai",
+      "description": {
+        "zh": "查开源音频生成代码、MusicGen模型和训练推理文档；代码与权重许可不同。",
+        "en": "Explore audio-generation code, MusicGen models and documentation; code and weight licences differ."
+      },
+      "language": "英文",
+      "cost": "mixed",
+      "account": "none",
+      "tags": [
+        "MusicGen",
+        "开源代码",
+        "本地模型",
+        "research"
+      ],
+      "featured": false,
+      "checked_on": "2026-11-02",
+      "sources": [
+        "https://github.com/facebookresearch/audiocraft"
+      ]
+    }
+  ]
+}
