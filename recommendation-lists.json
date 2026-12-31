@@ -1,0 +1,846 @@
+{
+  "generated": "2026-12-31",
+  "list_count": 10,
+  "lists": [
+    {
+      "id": "theory-start",
+      "title_zh": "零基础乐理与练耳",
+      "title_en": "Theory and ear training for beginners",
+      "count": 12,
+      "items": [
+        {
+          "id": "learningmusic",
+          "name": "Ableton Learning Music",
+          "url": "https://learningmusic.ableton.com/",
+          "status": "available",
+          "cost": "free",
+          "reason": "在浏览器里动手尝试节奏、音阶、和弦与歌曲结构。"
+        },
+        {
+          "id": "chrome-music-lab",
+          "name": "Chrome Music Lab",
+          "url": "https://musiclab.chromeexperiments.com/",
+          "status": "available",
+          "cost": "free",
+          "reason": "在浏览器中用声音实验认识节奏、旋律、频谱和共振。"
+        },
+        {
+          "id": "musictheory",
+          "name": "musictheory.net",
+          "url": "https://www.musictheory.net/",
+          "status": "available",
+          "cost": "free",
+          "reason": "从基础乐理课程到可自定义的识谱与听力练习。"
+        },
+        {
+          "id": "learningsynths",
+          "name": "Ableton Learning Synths",
+          "url": "https://learningsynths.ableton.com/",
+          "status": "available",
+          "cost": "free",
+          "reason": "通过交互实验理解振荡器、滤波器与合成声音。"
+        },
+        {
+          "id": "berklee-online",
+          "name": "Berklee Online",
+          "url": "https://www.berklee.edu/berklee-online",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "查看伯克利在线音乐课程、证书与学位项目及学习资料。"
+        },
+        {
+          "id": "carnegie-education",
+          "name": "Carnegie Hall Education",
+          "url": "https://www.carnegiehall.org/Education",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "寻找面向教师、家庭和青年音乐人的艺术教育项目与资料。"
+        },
+        {
+          "id": "hooktheory",
+          "name": "Hooktheory",
+          "url": "https://www.hooktheory.com/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "查歌曲和声分析，用Hookpad组织旋律与和弦，并做听辨练习。"
+        },
+        {
+          "id": "lightnote",
+          "name": "Lightnote",
+          "url": "https://www.lightnote.co/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "用可听可看的交互课程认识声音、音阶与和弦。"
+        },
+        {
+          "id": "soundgym",
+          "name": "SoundGym",
+          "url": "https://www.soundgym.co/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "练习制作听辨，包括频率、EQ、动态与立体声相关任务。"
+        },
+        {
+          "id": "tonegym",
+          "name": "ToneGym",
+          "url": "https://www.tonegym.co/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "通过音程、和弦、节奏和视唱类练习训练音乐听觉。"
+        },
+        {
+          "id": "tonedear",
+          "name": "TonedEar",
+          "url": "https://tonedear.com/",
+          "status": "available",
+          "cost": "free",
+          "reason": "围绕音程、和弦、音阶与调内听感进行日常练耳。"
+        },
+        {
+          "id": "train-your-ears",
+          "name": "TrainYourEars",
+          "url": "https://www.trainyourears.com/",
+          "status": "available",
+          "cost": "paid",
+          "reason": "用EQ听辨软件练习识别频率和均衡变化。"
+        }
+      ]
+    },
+    {
+      "id": "instrument-practice",
+      "title_zh": "学乐器与练习工具",
+      "title_en": "Instrument practice",
+      "count": 6,
+      "items": [
+        {
+          "id": "justinguitar",
+          "name": "JustinGuitar",
+          "url": "https://www.justinguitar.com/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "按入门课程学习吉他和弦、节奏与练习安排；网站课程和应用产品分开查看。"
+        },
+        {
+          "id": "fender-play",
+          "name": "Fender Play",
+          "url": "https://www.fender.com/play",
+          "status": "available",
+          "cost": "paid",
+          "reason": "查找吉他、贝斯与尤克里里的分级视频课程和练习。"
+        },
+        {
+          "id": "pianote",
+          "name": "Pianote",
+          "url": "https://www.pianote.com/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "查钢琴课程、和弦与视奏资料，以及公开教学文章。"
+        },
+        {
+          "id": "sight-reading-factory",
+          "name": "Sight Reading Factory",
+          "url": "https://www.sightreadingfactory.com/",
+          "status": "available",
+          "cost": "paid",
+          "reason": "按乐器与难度生成视奏、视唱练习，适合个人和课堂训练。"
+        },
+        {
+          "id": "soundslice",
+          "name": "Soundslice",
+          "url": "https://www.soundslice.com/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "把乐谱与真实录音或视频同步，进行慢速、循环和扒谱练习。"
+        },
+        {
+          "id": "flowkey",
+          "name": "flowkey",
+          "url": "https://www.flowkey.com/en",
+          "status": "available",
+          "cost": "paid",
+          "reason": "跟随钢琴示范与乐谱练曲，使用分手、慢速和循环练习功能。"
+        }
+      ]
+    },
+    {
+      "id": "compose-record",
+      "title_zh": "编曲与录音入门",
+      "title_en": "Composition and recording",
+      "count": 12,
+      "items": [
+        {
+          "id": "audacity",
+          "name": "Audacity",
+          "url": "https://www.audacityteam.org/",
+          "status": "available",
+          "cost": "open",
+          "reason": "开源音频编辑器，适合录音、剪辑、格式转换与声音分析。"
+        },
+        {
+          "id": "bandlab",
+          "name": "BandLab Studio",
+          "url": "https://www.bandlab.com/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "在网页或移动端录音、编曲、混音并与他人协作。"
+        },
+        {
+          "id": "ableton",
+          "name": "Ableton Live",
+          "url": "https://www.ableton.com/",
+          "status": "available",
+          "cost": "paid",
+          "reason": "了解适合编曲、现场演出与声音实验的音乐制作工具。"
+        },
+        {
+          "id": "ardour",
+          "name": "Ardour",
+          "url": "https://ardour.org/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "专注多轨录音与混音的开源工作站，下载方式与费用因版本而异。"
+        },
+        {
+          "id": "beepbox",
+          "name": "BeepBox",
+          "url": "https://www.beepbox.co/",
+          "status": "available",
+          "cost": "free",
+          "reason": "在浏览器中写短旋律和多轨音型，通过链接保存和分享作品。"
+        },
+        {
+          "id": "bitwig",
+          "name": "Bitwig Studio",
+          "url": "https://www.bitwig.com/",
+          "status": "available",
+          "cost": "paid",
+          "reason": "结合时间线、片段启动与模块化调制进行编曲和演出。"
+        },
+        {
+          "id": "cubase",
+          "name": "Cubase",
+          "url": "https://www.steinberg.net/cubase/",
+          "status": "available",
+          "cost": "paid",
+          "reason": "查看音频录制、MIDI编曲、混音功能和各版本差异。"
+        },
+        {
+          "id": "flstudio",
+          "name": "FL Studio",
+          "url": "https://www.image-line.com/",
+          "status": "available",
+          "cost": "paid",
+          "reason": "以步进节奏、钢琴卷帘和编曲工具构建完整作品。"
+        },
+        {
+          "id": "lmms",
+          "name": "LMMS",
+          "url": "https://lmms.io/",
+          "status": "available",
+          "cost": "open",
+          "reason": "使用开源的节奏编辑器、合成器与钢琴卷帘制作音乐。"
+        },
+        {
+          "id": "logic-pro",
+          "name": "Logic Pro",
+          "url": "https://www.apple.com/logic-pro/",
+          "status": "available",
+          "cost": "paid",
+          "reason": "查看Mac与iPad音乐制作软件的录音、编曲、乐器和效果器功能。"
+        },
+        {
+          "id": "mixxx",
+          "name": "Mixxx",
+          "url": "https://mixxx.org/",
+          "status": "available",
+          "cost": "open",
+          "reason": "使用数字唱盘、节拍同步和混音工具练习DJ演出。"
+        },
+        {
+          "id": "pro-tools",
+          "name": "Pro Tools",
+          "url": "https://www.avid.com/pro-tools",
+          "status": "available",
+          "cost": "paid",
+          "reason": "查看录音、音频编辑、混音与后期制作工作流及软件版本。"
+        }
+      ]
+    },
+    {
+      "id": "ai-music",
+      "title_zh": "AI 音乐工具与生成",
+      "title_en": "AI music tools",
+      "count": 10,
+      "items": [
+        {
+          "id": "acestudio",
+          "name": "ACE Studio",
+          "url": "https://acestudio.ai/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "将歌词与旋律转为AI歌声，并探索声音制作工具。"
+        },
+        {
+          "id": "aiva",
+          "name": "AIVA",
+          "url": "https://www.aiva.ai/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "以风格与创作方向为起点生成配乐和器乐草稿。"
+        },
+        {
+          "id": "audiocraft",
+          "name": "AudioCraft / MusicGen",
+          "url": "https://github.com/facebookresearch/audiocraft",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "查开源音频生成代码、MusicGen模型和训练推理文档；代码与权重许可不同。"
+        },
+        {
+          "id": "songstarter",
+          "name": "BandLab SongStarter",
+          "url": "https://www.bandlab.com/songstarter",
+          "status": "available",
+          "cost": "free",
+          "reason": "生成节奏与和声草稿，再进入编曲工具继续制作。"
+        },
+        {
+          "id": "fadr",
+          "name": "Fadr",
+          "url": "https://fadr.com/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "进行分轨、混音改编，并查看文字生成乐器与鼓组工具。"
+        },
+        {
+          "id": "kits-ai",
+          "name": "Kits AI",
+          "url": "https://www.kits.ai/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "查看AI歌声与音频工具、声音选择及相应使用条件。"
+        },
+        {
+          "id": "lalalai",
+          "name": "LALAL.AI",
+          "url": "https://www.lalal.ai/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "查人声、乐器分离及录音清理工具，按处理任务选择入口。"
+        },
+        {
+          "id": "moises",
+          "name": "Moises",
+          "url": "https://moises.ai/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "用分轨、速度与调性相关工具辅助练习、制作和协作。"
+        },
+        {
+          "id": "stableaudio",
+          "name": "Stable Audio",
+          "url": "https://stableaudio.com/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "通过文字描述生成音频，按当前产品说明核对长度和使用条件。"
+        },
+        {
+          "id": "udio",
+          "name": "Udio",
+          "url": "https://www.udio.com/",
+          "status": "needs_login",
+          "cost": "freemium",
+          "reason": "通过文字提示生成音乐，编辑与导出能力以当前服务说明为准。"
+        }
+      ]
+    },
+    {
+      "id": "scores-notation",
+      "title_zh": "乐谱、识谱与记谱",
+      "title_en": "Scores and notation",
+      "count": 9,
+      "items": [
+        {
+          "id": "musescore",
+          "name": "MuseScore Studio",
+          "url": "https://musescore.org/",
+          "status": "available",
+          "cost": "open",
+          "reason": "开源记谱软件，支持MIDI输入与MusicXML交换。"
+        },
+        {
+          "id": "denemo",
+          "name": "Denemo",
+          "url": "https://www.denemo.org/",
+          "status": "available",
+          "cost": "open",
+          "reason": "用键盘或MIDI输入乐谱，并通过LilyPond排版。"
+        },
+        {
+          "id": "dorico",
+          "name": "Dorico",
+          "url": "https://www.steinberg.net/dorico/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "创作、排版和回放乐谱，按需求选择免费SE或其他版本。"
+        },
+        {
+          "id": "flat",
+          "name": "Flat",
+          "url": "https://flat.io/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "在浏览器中写谱、回放，并与他人协作编辑。"
+        },
+        {
+          "id": "frescobaldi",
+          "name": "Frescobaldi",
+          "url": "https://frescobaldi.org/",
+          "status": "available",
+          "cost": "open",
+          "reason": "编辑LilyPond乐谱文本，结合预览与MIDI功能检查作品。"
+        },
+        {
+          "id": "imslp",
+          "name": "IMSLP",
+          "url": "https://imslp.org/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "按作曲家、作品与配器检索历史乐谱和演奏录音。"
+        },
+        {
+          "id": "lilypond",
+          "name": "LilyPond",
+          "url": "https://lilypond.org/",
+          "status": "available",
+          "cost": "open",
+          "reason": "通过文本描述音乐，生成精细排版的印刷乐谱。"
+        },
+        {
+          "id": "mutopia",
+          "name": "Mutopia Project",
+          "url": "https://www.mutopiaproject.org/",
+          "status": "available",
+          "cost": "free",
+          "reason": "查找可下载的PDF乐谱、MIDI及LilyPond源文件。"
+        },
+        {
+          "id": "noteflight",
+          "name": "Noteflight",
+          "url": "https://www.noteflight.com/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "在线创作与分享乐谱，连接音乐学习和协作场景。"
+        }
+      ]
+    },
+    {
+      "id": "midi-transcription",
+      "title_zh": "MIDI 与转写",
+      "title_en": "MIDI and transcription",
+      "count": 5,
+      "items": [
+        {
+          "id": "midi-association",
+          "name": "MIDI Association",
+          "url": "https://midi.org/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "查MIDI规范、MIDI 2.0资料、兼容性教育文章与行业活动。"
+        },
+        {
+          "id": "giant-midi-piano",
+          "name": "GiantMIDI-Piano",
+          "url": "https://github.com/bytedance/GiantMIDI-Piano",
+          "status": "available",
+          "cost": "free",
+          "reason": "查钢琴MIDI研究数据、元数据和论文相关说明。"
+        },
+        {
+          "id": "lakh-midi",
+          "name": "Lakh MIDI Dataset",
+          "url": "https://colinraffel.com/projects/lmd/",
+          "status": "available",
+          "cost": "free",
+          "reason": "查看研究用MIDI数据集、文件说明、匹配数据与来源许可说明。"
+        },
+        {
+          "id": "basic-pitch",
+          "name": "Spotify Basic Pitch",
+          "url": "https://basicpitch.spotify.com/",
+          "status": "available",
+          "cost": "open",
+          "reason": "把单件乐器录音转换成可继续编辑的MIDI，并核对转写结果。"
+        },
+        {
+          "id": "online-sequencer",
+          "name": "Online Sequencer",
+          "url": "https://onlinesequencer.net/",
+          "status": "needs_login",
+          "cost": "free",
+          "reason": "用钢琴卷帘编写音符、调整音色并浏览社区分享的音序。"
+        }
+      ]
+    },
+    {
+      "id": "sounds-plugins",
+      "title_zh": "音源、采样与效果器",
+      "title_en": "Samples, plugins and effects",
+      "count": 12,
+      "items": [
+        {
+          "id": "polyphone",
+          "name": "Polyphone",
+          "url": "https://www.polyphone.io/",
+          "status": "available",
+          "cost": "free",
+          "reason": "编辑SoundFont，设置采样分区并查看音色库与使用文档。"
+        },
+        {
+          "id": "surge",
+          "name": "Surge XT",
+          "url": "https://surge-synthesizer.github.io/",
+          "status": "available",
+          "cost": "open",
+          "reason": "开源混合合成器，集合多种振荡、调制与效果工具。"
+        },
+        {
+          "id": "airwindows",
+          "name": "Airwindows",
+          "url": "https://www.airwindows.com/",
+          "status": "available",
+          "cost": "free",
+          "reason": "按处理用途寻找轻量音频插件，配合作者说明和示范使用。"
+        },
+        {
+          "id": "audio-damage",
+          "name": "Audio Damage",
+          "url": "https://www.audiodamage.com/",
+          "status": "available",
+          "cost": "paid",
+          "reason": "寻找合成器、延迟、混响与实验性声音处理插件。"
+        },
+        {
+          "id": "decent-samples",
+          "name": "Decent Samples",
+          "url": "https://www.decentsamples.com/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "获取Decent Sampler，并查相应免费和付费采样乐器。"
+        },
+        {
+          "id": "fabfilter",
+          "name": "FabFilter",
+          "url": "https://www.fabfilter.com/",
+          "status": "available",
+          "cost": "paid",
+          "reason": "查EQ、压缩、限制与混响插件，以及相应教学和手册。"
+        },
+        {
+          "id": "freepats",
+          "name": "FreePats",
+          "url": "https://freepats.zenvoid.org/",
+          "status": "available",
+          "cost": "open",
+          "reason": "探索开放许可的采样乐器与音色库项目。"
+        },
+        {
+          "id": "freesound",
+          "name": "Freesound",
+          "url": "https://freesound.org/",
+          "status": "available",
+          "cost": "free",
+          "reason": "检索环境声、音效与采样，下载前核对各文件许可。"
+        },
+        {
+          "id": "native-instruments",
+          "name": "Native Instruments",
+          "url": "https://www.native-instruments.com/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "按乐器与用途查音源、采样器、效果器和相关硬件。"
+        },
+        {
+          "id": "noteperformer",
+          "name": "NotePerformer",
+          "url": "https://www.noteperformer.com/",
+          "status": "available",
+          "cost": "paid",
+          "reason": "为兼容的记谱软件提供管弦乐回放；安装前核对支持版本。"
+        },
+        {
+          "id": "orchestral-tools",
+          "name": "Orchestral Tools",
+          "url": "https://www.orchestraltools.com/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "查管弦乐、民族乐器与声音设计音源及演示。"
+        },
+        {
+          "id": "pianobook",
+          "name": "Pianobook",
+          "url": "https://www.pianobook.co.uk/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "发现社区制作的采样乐器，留意播放器、下载与许可说明。"
+        }
+      ]
+    },
+    {
+      "id": "release-rights",
+      "title_zh": "发行、版权与变现",
+      "title_en": "Release and rights",
+      "count": 5,
+      "items": [
+        {
+          "id": "creative-commons",
+          "name": "Creative Commons",
+          "url": "https://creativecommons.org/",
+          "status": "available",
+          "cost": "free",
+          "reason": "查CC许可、公共领域工具与署名、改编和使用条件说明。"
+        },
+        {
+          "id": "distrokid",
+          "name": "DistroKid",
+          "url": "https://distrokid.com/",
+          "status": "possibly_expired",
+          "cost": "paid",
+          "reason": "查看独立音乐数字发行、平台上架与发行管理服务。"
+        },
+        {
+          "id": "tunecore",
+          "name": "TuneCore",
+          "url": "https://www.tunecore.com/",
+          "status": "available",
+          "cost": "paid",
+          "reason": "查数字发行、词曲管理及艺人服务的适用范围和流程。"
+        },
+        {
+          "id": "cdbaby",
+          "name": "CD Baby",
+          "url": "https://cdbaby.com/",
+          "status": "available",
+          "cost": "paid",
+          "reason": "了解数字发行、实体唱片和音乐授权相关服务。"
+        },
+        {
+          "id": "spotify-artists",
+          "name": "Spotify for Artists",
+          "url": "https://artists.spotify.com/home",
+          "status": "available",
+          "cost": "free",
+          "reason": "查看艺人后台、受众数据、推广与发行准备资料。"
+        }
+      ]
+    },
+    {
+      "id": "free-open",
+      "title_zh": "免费或开源优先工具",
+      "title_en": "Free and open-source first",
+      "count": 12,
+      "items": [
+        {
+          "id": "learningmusic",
+          "name": "Ableton Learning Music",
+          "url": "https://learningmusic.ableton.com/",
+          "status": "available",
+          "cost": "free",
+          "reason": "在浏览器里动手尝试节奏、音阶、和弦与歌曲结构。"
+        },
+        {
+          "id": "bandlab",
+          "name": "BandLab Studio",
+          "url": "https://www.bandlab.com/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "在网页或移动端录音、编曲、混音并与他人协作。"
+        },
+        {
+          "id": "chrome-music-lab",
+          "name": "Chrome Music Lab",
+          "url": "https://musiclab.chromeexperiments.com/",
+          "status": "available",
+          "cost": "free",
+          "reason": "在浏览器中用声音实验认识节奏、旋律、频谱和共振。"
+        },
+        {
+          "id": "kexp",
+          "name": "KEXP",
+          "url": "https://www.kexp.org/",
+          "status": "available",
+          "cost": "free",
+          "reason": "听电台、查看播放列表，并观看乐队现场演出。"
+        },
+        {
+          "id": "polyphone",
+          "name": "Polyphone",
+          "url": "https://www.polyphone.io/",
+          "status": "available",
+          "cost": "free",
+          "reason": "编辑SoundFont，设置采样分区并查看音色库与使用文档。"
+        },
+        {
+          "id": "musictheory",
+          "name": "musictheory.net",
+          "url": "https://www.musictheory.net/",
+          "status": "available",
+          "cost": "free",
+          "reason": "从基础乐理课程到可自定义的识谱与听力练习。"
+        },
+        {
+          "id": "netease",
+          "name": "网易云音乐",
+          "url": "https://music.163.com/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "用歌单、乐评与榜单探索华语及全球音乐。"
+        },
+        {
+          "id": "aiva",
+          "name": "AIVA",
+          "url": "https://www.aiva.ai/",
+          "status": "available",
+          "cost": "freemium",
+          "reason": "以风格与创作方向为起点生成配乐和器乐草稿。"
+        },
+        {
+          "id": "learningsynths",
+          "name": "Ableton Learning Synths",
+          "url": "https://learningsynths.ableton.com/",
+          "status": "available",
+          "cost": "free",
+          "reason": "通过交互实验理解振荡器、滤波器与合成声音。"
+        },
+        {
+          "id": "airwindows",
+          "name": "Airwindows",
+          "url": "https://www.airwindows.com/",
+          "status": "available",
+          "cost": "free",
+          "reason": "按处理用途寻找轻量音频插件，配合作者说明和示范使用。"
+        },
+        {
+          "id": "songstarter",
+          "name": "BandLab SongStarter",
+          "url": "https://www.bandlab.com/songstarter",
+          "status": "available",
+          "cost": "free",
+          "reason": "生成节奏与和声草稿，再进入编曲工具继续制作。"
+        },
+        {
+          "id": "beepbox",
+          "name": "BeepBox",
+          "url": "https://www.beepbox.co/",
+          "status": "available",
+          "cost": "free",
+          "reason": "在浏览器中写短旋律和多轨音型，通过链接保存和分享作品。"
+        }
+      ]
+    },
+    {
+      "id": "research-community",
+      "title_zh": "研究档案与社区资讯",
+      "title_en": "Research archives and community",
+      "count": 12,
+      "items": [
+        {
+          "id": "musicbrainz",
+          "name": "MusicBrainz",
+          "url": "https://musicbrainz.org/",
+          "status": "available",
+          "cost": "open",
+          "reason": "查询并协作整理音乐人、发行与录音的结构化资料。"
+        },
+        {
+          "id": "ismir",
+          "name": "ISMIR",
+          "url": "https://ismir.net/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "查音乐信息检索研究、会议、社群和教育资料。"
+        },
+        {
+          "id": "mei",
+          "name": "Music Encoding Initiative",
+          "url": "https://music-encoding.org/",
+          "status": "available",
+          "cost": "free",
+          "reason": "查MEI数字乐谱编码、相关项目、会议与社区资料。"
+        },
+        {
+          "id": "rism-online",
+          "name": "RISM Online",
+          "url": "https://rism.online/",
+          "status": "available",
+          "cost": "free",
+          "reason": "检索图书馆和档案馆收藏的音乐手稿、早期印谱及相关文献。"
+        },
+        {
+          "id": "soundonsound",
+          "name": "Sound On Sound",
+          "url": "https://www.soundonsound.com/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "阅读录音技术、设备评测与音乐制作专题。"
+        },
+        {
+          "id": "tonejs",
+          "name": "Tone.js",
+          "url": "https://tonejs.github.io/",
+          "status": "available",
+          "cost": "open",
+          "reason": "为网页音乐应用编写合成器、效果器与节奏调度。"
+        },
+        {
+          "id": "music-notation-w3c",
+          "name": "W3C Music Notation Community Group",
+          "url": "https://www.w3.org/community/music-notation/",
+          "status": "available",
+          "cost": "free",
+          "reason": "查MusicXML、SMuFL与MNX等数字记谱规范及社区讨论。"
+        },
+        {
+          "id": "music21",
+          "name": "music21",
+          "url": "https://music21.org/music21docs/",
+          "status": "available",
+          "cost": "open",
+          "reason": "用Python读取乐谱与MIDI，分析音高、和弦和音乐结构。"
+        },
+        {
+          "id": "mdz",
+          "name": "巴伐利亚数字化中心 MDZ",
+          "url": "https://www.digitale-sammlungen.de/en/",
+          "status": "available",
+          "cost": "mixed",
+          "reason": "检索历史数字文献与馆藏，结合题名和作曲家寻找乐谱资料。"
+        },
+        {
+          "id": "aes",
+          "name": "Audio Engineering Society",
+          "url": "https://aes.org/",
+          "status": "needs_login",
+          "cost": "mixed",
+          "reason": "查音频工程会议、论文、技术活动与标准相关入口。"
+        },
+        {
+          "id": "gearspace",
+          "name": "Gearspace",
+          "url": "https://gearspace.com/",
+          "status": "needs_login",
+          "cost": "mixed",
+          "reason": "围绕录音设备、棚内实践与制作经验展开交流。"
+        },
+        {
+          "id": "kvr",
+          "name": "KVR Audio",
+          "url": "https://www.kvraudio.com/",
+          "status": "needs_login",
+          "cost": "mixed",
+          "reason": "查找音频插件、产品动态、用户评测与制作讨论。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checked_on": "2026-11-02",
+  "checked_on": "2026-12-31",
   "categories": [
     {
       "id": "listen",
@@ -95,10 +95,14 @@
         "playlists"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://music.163.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "qqmusic",
@@ -119,10 +123,14 @@
         "Chinese music"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://y.qq.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "spotify",
@@ -143,11 +151,15 @@
         "podcasts"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://open.spotify.com/",
         "https://www.spotify.com/us/free/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "possibly_expired",
+      "http_status": null,
+      "status_note": "URLError: <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>"
     },
     {
       "id": "applemusic",
@@ -168,11 +180,15 @@
         "albums"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://music.apple.com/",
         "https://www.apple.com/apple-music/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "bandcamp",
@@ -193,10 +209,14 @@
         "albums"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://bandcamp.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "possibly_expired",
+      "http_status": null,
+      "status_note": "URLError: <urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
     },
     {
       "id": "soundcloud",
@@ -217,10 +237,14 @@
         "remixes"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://soundcloud.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "possibly_expired",
+      "http_status": null,
+      "status_note": "URLError: <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>"
     },
     {
       "id": "musictheory",
@@ -241,11 +265,15 @@
         "ear training"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.musictheory.net/",
         "https://www.musictheory.net/faq"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "teoria",
@@ -266,12 +294,16 @@
         "analysis"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.teoria.com/",
         "https://www.teoria.com/en/help/about.php",
         "https://www.teoria.com/en/help/sessions.php"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "learningmusic",
@@ -292,11 +324,15 @@
         "beats"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://learningmusic.ableton.com/",
         "https://www.ableton.com/en/classroom/support/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "learningsynths",
@@ -317,11 +353,15 @@
         "sound design"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://learningsynths.ableton.com/",
         "https://www.ableton.com/en/classroom/support/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "musicca",
@@ -342,10 +382,14 @@
         "virtual piano"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.musicca.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "possibly_expired",
+      "http_status": null,
+      "status_note": "URLError: <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>"
     },
     {
       "id": "tonedear",
@@ -366,11 +410,15 @@
         "intervals"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://tonedear.com/",
         "https://tonedear.com/ear-training/intervals"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "ableton",
@@ -391,10 +439,14 @@
         "live performance"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.ableton.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "reaper",
@@ -415,10 +467,14 @@
         "MIDI"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.reaper.fm/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "flstudio",
@@ -439,10 +495,14 @@
         "beats"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.image-line.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "audacity",
@@ -463,10 +523,14 @@
         "recording"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.audacityteam.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "lmms",
@@ -487,11 +551,15 @@
         "sequencer"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://lmms.io/",
         "https://docs.lmms.io/user-manual/getting-started/faq"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "ardour",
@@ -512,10 +580,14 @@
         "open source"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://ardour.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "suno",
@@ -536,10 +608,14 @@
         "song generation"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://suno.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "possibly_expired",
+      "http_status": null,
+      "status_note": "URLError: <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>"
     },
     {
       "id": "udio",
@@ -560,12 +636,16 @@
         "prompts"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.udio.com/",
         "https://help.udio.com/en/articles/10739104-creating-a-udio-account",
         "https://help.udio.com/en/articles/10739134-credits-and-credit-limits"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "needs_login",
+      "http_status": 403,
+      "status_note": "HTTP 403（可能需登录、区域限制或防爬）"
     },
     {
       "id": "aiva",
@@ -586,10 +666,14 @@
         "scoring"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.aiva.ai/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "stableaudio",
@@ -610,11 +694,15 @@
         "prompts"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://stableaudio.com/",
         "https://stableaudio.com/guide"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "songstarter",
@@ -635,10 +723,14 @@
         "AI music"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.bandlab.com/songstarter"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "acestudio",
@@ -659,12 +751,16 @@
         "singing synthesis"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://acestudio.ai/",
         "https://acestudio.ai/terms-of-use/",
         "https://support.acestudio.ai/article/147-ace-studio-ai-credit"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "imslp",
@@ -685,10 +781,14 @@
         "classical"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://imslp.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "musescore",
@@ -709,10 +809,14 @@
         "MusicXML"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://musescore.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "mutopia",
@@ -733,10 +837,14 @@
         "LilyPond"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.mutopiaproject.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "lilypond",
@@ -757,11 +865,15 @@
         "notation"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://lilypond.org/",
         "https://lilypond.org/freedom.html"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "flat",
@@ -782,10 +894,14 @@
         "collaboration"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://flat.io/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "noteflight",
@@ -806,10 +922,14 @@
         "scores"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.noteflight.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "freesound",
@@ -830,10 +950,14 @@
         "field recording"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://freesound.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "freepats",
@@ -854,11 +978,15 @@
         "sampled instruments"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://freepats.zenvoid.org/",
         "https://freepats.zenvoid.org/about.html"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "pianobook",
@@ -879,11 +1007,15 @@
         "instruments"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.pianobook.co.uk/",
         "https://www.pianobook.co.uk/faq/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "labs",
@@ -904,11 +1036,15 @@
         "sample player"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://splice.com/instrument/labs-instrument",
         "https://labs.spitfireaudio.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "vital",
@@ -929,10 +1065,14 @@
         "synthesizer"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://vital.audio/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "surge",
@@ -953,10 +1093,14 @@
         "open source"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://surge-synthesizer.github.io/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "kvr",
@@ -977,10 +1121,14 @@
         "forum"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.kvraudio.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "needs_login",
+      "http_status": 403,
+      "status_note": "HTTP 403（可能需登录、区域限制或防爬）"
     },
     {
       "id": "gearspace",
@@ -1001,10 +1149,14 @@
         "forum"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://gearspace.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "needs_login",
+      "http_status": 403,
+      "status_note": "HTTP 403（可能需登录、区域限制或防爬）"
     },
     {
       "id": "vicontrol",
@@ -1025,10 +1177,14 @@
         "virtual instruments"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://vi-control.net/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "needs_login",
+      "http_status": 403,
+      "status_note": "HTTP 403（可能需登录、区域限制或防爬）"
     },
     {
       "id": "soundonsound",
@@ -1049,12 +1205,16 @@
         "production"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.soundonsound.com/",
         "https://www.soundonsound.com/shop/subscriptions",
         "https://www.soundonsound.com/information/privacy-policy"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "musicbrainz",
@@ -1075,10 +1235,14 @@
         "music database"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://musicbrainz.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "archiveaudio",
@@ -1099,13 +1263,17 @@
         "live recordings"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://archive.org/details/audio",
         "https://archive.org/about/",
         "https://help.archive.org/help/audio-and-music-items-a-basic-guide/",
         "https://help.archive.org/help/downloading-a-basic-guide/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "possibly_expired",
+      "http_status": null,
+      "status_note": "URLError: <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>"
     },
     {
       "id": "nts",
@@ -1126,10 +1294,14 @@
         "radio"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.nts.live/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "kexp",
@@ -1150,10 +1322,14 @@
         "live"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.kexp.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "lastfm",
@@ -1174,10 +1350,14 @@
         "scrobbling"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.last.fm/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "arte-concert",
@@ -1198,10 +1378,14 @@
         "concert"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.arte.tv/en/arte-concert/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "possibly_expired",
+      "http_status": null,
+      "status_note": "URLError: <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>"
     },
     {
       "id": "qobuz",
@@ -1222,10 +1406,14 @@
         "streaming"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.qobuz.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "possibly_expired",
+      "http_status": null,
+      "status_note": "URLError: <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>"
     },
     {
       "id": "berlin-dch",
@@ -1246,10 +1434,14 @@
         "classical"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.digitalconcerthall.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "kugou",
@@ -1270,10 +1462,14 @@
         "Chinese music"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.kugou.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "ncpa",
@@ -1294,10 +1490,14 @@
         "艺术教育"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.chncpa.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "justinguitar",
@@ -1318,11 +1518,15 @@
         "guitar"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.justinguitar.com/",
         "https://www.justinguitar.com/signup/free-beginner-course"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "fender-play",
@@ -1343,10 +1547,14 @@
         "lessons"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.fender.com/play"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "pianote",
@@ -1367,10 +1575,14 @@
         "piano"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.pianote.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "flowkey",
@@ -1391,10 +1603,14 @@
         "piano"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.flowkey.com/en"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "classics-for-kids",
@@ -1415,10 +1631,14 @@
         "启蒙"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.classicsforkids.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "possibly_expired",
+      "http_status": null,
+      "status_note": "RemoteDisconnected: Remote end closed connection without response"
     },
     {
       "id": "carnegie-education",
@@ -1439,10 +1659,14 @@
         "education"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.carnegiehall.org/Education"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "lightnote",
@@ -1463,10 +1687,14 @@
         "theory"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.lightnote.co/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "hooktheory",
@@ -1487,10 +1715,14 @@
         "analysis"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.hooktheory.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "sight-reading-factory",
@@ -1511,10 +1743,14 @@
         "sight-reading"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.sightreadingfactory.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "berklee-online",
@@ -1535,10 +1771,14 @@
         "education"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.berklee.edu/berklee-online"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "chrome-music-lab",
@@ -1559,10 +1799,14 @@
         "interactive"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://musiclab.chromeexperiments.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "soundgym",
@@ -1583,10 +1827,14 @@
         "ear training"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.soundgym.co/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "tonegym",
@@ -1607,10 +1855,14 @@
         "ear training"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.tonegym.co/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "train-your-ears",
@@ -1631,10 +1883,14 @@
         "training"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.trainyourears.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "bandlab",
@@ -1655,10 +1911,14 @@
         "DAW"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.bandlab.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "soundtrap",
@@ -1679,10 +1939,14 @@
         "DAW"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.soundtrap.com/musicmakers"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "logic-pro",
@@ -1703,10 +1967,14 @@
         "DAW"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.apple.com/logic-pro/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "cubase",
@@ -1727,11 +1995,15 @@
         "DAW"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.steinberg.net/cubase/",
         "https://www.steinberg.net/cubase/compare-editions/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "reason",
@@ -1752,10 +2024,14 @@
         "DAW"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.reasonstudios.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "waveform-free",
@@ -1776,10 +2052,14 @@
         "DAW"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.tracktion.com/products/waveform-free"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "ocenaudio",
@@ -1800,10 +2080,14 @@
         "editor"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.ocenaudio.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "vcv-rack",
@@ -1824,10 +2108,14 @@
         "modular"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://vcvrack.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "sonic-pi",
@@ -1848,10 +2136,14 @@
         "live coding"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://sonic-pi.net/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "supercollider",
@@ -1872,10 +2164,14 @@
         "audio programming"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://supercollider.github.io/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "mixxx",
@@ -1896,10 +2192,14 @@
         "open source"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://mixxx.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "beepbox",
@@ -1920,10 +2220,14 @@
         "sequencer"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.beepbox.co/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "online-sequencer",
@@ -1944,10 +2248,14 @@
         "sequencer"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://onlinesequencer.net/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "needs_login",
+      "http_status": 403,
+      "status_note": "HTTP 403（可能需登录、区域限制或防爬）"
     },
     {
       "id": "pro-tools",
@@ -1968,10 +2276,14 @@
         "DAW"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.avid.com/pro-tools"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "bitwig",
@@ -1992,10 +2304,14 @@
         "DAW"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.bitwig.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "renoise",
@@ -2016,10 +2332,14 @@
         "sequencer"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.renoise.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "dorico",
@@ -2040,11 +2360,15 @@
         "notation"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.steinberg.net/dorico/",
         "https://www.steinberg.net/dorico/se"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "soundslice",
@@ -2065,10 +2389,14 @@
         "transcription"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.soundslice.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "songsterr",
@@ -2089,10 +2417,14 @@
         "tabs"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.songsterr.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "possibly_expired",
+      "http_status": 103,
+      "status_note": "HTTP 103（服务端或网关返回，待人工复核）"
     },
     {
       "id": "denemo",
@@ -2113,10 +2445,14 @@
         "notation"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.denemo.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "frescobaldi",
@@ -2137,10 +2473,14 @@
         "editor"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://frescobaldi.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "noteperformer",
@@ -2161,10 +2501,14 @@
         "playback"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.noteperformer.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "midi-association",
@@ -2185,10 +2529,14 @@
         "standards"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://midi.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "basic-pitch",
@@ -2209,10 +2557,14 @@
         "transcription"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://basicpitch.spotify.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "polyphone",
@@ -2233,10 +2585,14 @@
         "sound bank"
       ],
       "featured": true,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.polyphone.io/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "sfz-format",
@@ -2257,10 +2613,14 @@
         "documentation"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://sfzformat.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "lakh-midi",
@@ -2281,10 +2641,14 @@
         "dataset"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://colinraffel.com/projects/lmd/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "giant-midi-piano",
@@ -2305,10 +2669,14 @@
         "dataset"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://github.com/bytedance/GiantMIDI-Piano"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "music21",
@@ -2329,10 +2697,14 @@
         "research"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://music21.org/music21docs/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "tonejs",
@@ -2353,10 +2725,14 @@
         "JavaScript"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://tonejs.github.io/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "native-instruments",
@@ -2377,10 +2753,14 @@
         "plugins"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.native-instruments.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "uhe",
@@ -2401,10 +2781,14 @@
         "synthesizer"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://u-he.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "fabfilter",
@@ -2425,10 +2809,14 @@
         "plugins"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.fabfilter.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "voxengo",
@@ -2449,10 +2837,14 @@
         "plugins"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.voxengo.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "plugin-boutique",
@@ -2473,10 +2865,14 @@
         "store"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.pluginboutique.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "plugins4free",
@@ -2497,10 +2893,14 @@
         "plugins"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://plugins4free.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "spitfire-audio",
@@ -2521,10 +2921,14 @@
         "libraries"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.spitfireaudio.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "orchestral-tools",
@@ -2545,10 +2949,14 @@
         "libraries"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.orchestraltools.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "decent-samples",
@@ -2569,10 +2977,14 @@
         "sampler"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.decentsamples.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "samplicity",
@@ -2593,10 +3005,14 @@
         "reverb"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://samplicity.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "airwindows",
@@ -2617,10 +3033,14 @@
         "plugins"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.airwindows.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "izotope",
@@ -2641,10 +3061,14 @@
         "plugins"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.izotope.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "audio-damage",
@@ -2665,10 +3089,14 @@
         "plugins"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.audiodamage.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "rism-online",
@@ -2689,11 +3117,15 @@
         "catalogue"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://rism.online/",
         "https://rism.info/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "mdz",
@@ -2714,10 +3146,14 @@
         "archive"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.digitale-sammlungen.de/en/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "ismir",
@@ -2738,10 +3174,14 @@
         "MIR"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://ismir.net/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "mei",
@@ -2762,10 +3202,14 @@
         "encoding"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://music-encoding.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "aes",
@@ -2786,10 +3230,14 @@
         "research"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://aes.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "needs_login",
+      "http_status": 403,
+      "status_note": "HTTP 403（可能需登录、区域限制或防爬）"
     },
     {
       "id": "creative-commons",
@@ -2810,10 +3258,14 @@
         "licensing"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://creativecommons.org/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "music-notation-w3c",
@@ -2834,10 +3286,14 @@
         "notation"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.w3.org/community/music-notation/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "distrokid",
@@ -2858,10 +3314,14 @@
         "distribution"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://distrokid.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "possibly_expired",
+      "http_status": null,
+      "status_note": "URLError: <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>"
     },
     {
       "id": "tunecore",
@@ -2882,10 +3342,14 @@
         "distribution"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.tunecore.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "cdbaby",
@@ -2906,10 +3370,14 @@
         "distribution"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://cdbaby.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "spotify-artists",
@@ -2930,10 +3398,14 @@
         "analytics"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://artists.spotify.com/home"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "moises",
@@ -2954,10 +3426,14 @@
         "stems"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://moises.ai/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "lalalai",
@@ -2978,10 +3454,14 @@
         "separation"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.lalal.ai/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "fadr",
@@ -3002,10 +3482,14 @@
         "stems"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://fadr.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "kits-ai",
@@ -3026,10 +3510,14 @@
         "vocals"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://www.kits.ai/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     },
     {
       "id": "magenta",
@@ -3050,10 +3538,14 @@
         "AI"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://magenta.withgoogle.com/"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "possibly_expired",
+      "http_status": null,
+      "status_note": "URLError: <urlopen error [WinError 10051] 向一个无法连接的网络尝试了一个套接字操作。>"
     },
     {
       "id": "audiocraft",
@@ -3074,10 +3566,21 @@
         "research"
       ],
       "featured": false,
-      "checked_on": "2026-11-02",
+      "checked_on": "2026-12-31",
       "sources": [
         "https://github.com/facebookresearch/audiocraft"
-      ]
+      ],
+      "last_verified": "2026-12-31",
+      "status": "available",
+      "http_status": 200,
+      "status_note": "HTTP 200"
     }
-  ]
+  ],
+  "verification_summary": {
+    "checked": 124,
+    "available": 106,
+    "needs_login": 6,
+    "possibly_expired": 12,
+    "note": "自动巡检仅代表 2026-12-31 的 HTTP 观察；需登录/防爬/区域限制不等同失效，已在 status_note 标注待人工复核。"
+  }
 }
